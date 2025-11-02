@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <!-- CSS Linking -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/layout.css" />
+        <link rel="stylesheet" href="css/components.css" />
+        <link rel="stylesheet" href="css/page_css/index.css" />
+        <link rel="stylesheet" href="css/component_skeletons/button.css" />
+        <link rel="stylesheet" href="css/component_skeletons/footer.css" />
+        <link rel="stylesheet" href="css/page_css/genai.css" />
+
+        <link
+            rel="icon"
+            type="image/x-icon"
+            href="assets/favicon_io/favicon.ico"
+        />
+
+        <title>GenAI</title>
+    </head>
+    <body>
+        <!-- MOBILE NAVIGATION -->
+        <nav id="nav-mobile" aria-label="Main Navigation">
+            <!-- Hamburger button -->
+            <button
+                id="menu-toggle"
+                aria-controls="mobile-menu"
+                aria-expanded="false"
+                aria-label="Open main menu"
+                class="menu-toggle"
+            >
+                <span aria-hidden="true" class="menu-icon"></span>
+            </button>
+
+            <!-- Overlay for background dim -->
+            <div id="menu-overlay" class="menu-overlay"></div>
+
+            <!-- Slide-out side menu -->
+            <div id="mobile-menu" class="mobile-menu">
+                <ul>
+                    <li>
+                        <a href="index.html">🏠 Home</a>
+                    </li>
+                    <li>
+                        <button
+                            class="submenu-toggle"
+                            aria-expanded="false"
+                            aria-controls="community-submenu"
+                        >
+                            🫂 Community ▾
+                        </button>
+                        <ul id="community-submenu" class="submenu">
+                            <li>
+                                <a href="community_home.html">📷 Creators</a>
+                            </li>
+                            <li><a href="connect_messages.html">💬 Chat</a></li>
+                            <li><a href="resources.html">🪴 Grow</a></li>
+                            <li><a href="events.html">🎫 Events</a></li>
+                            <li><a href="forum.html">📜 Forum</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="portfoliohome.html">🧙‍♂️ Portfolio</a></li>
+                    <li><a href="newshome.html">📰 News</a></li>
+                    <li><a href="about_us.html">✨ About Us</a></li>
+                    <li>
+                        <a href="implementation_rationale.html">⚖️ Rationale</a>
+                    </li>
+                    <li>
+                        <a
+                            href="genai_mt_acknowledgement.html"
+                            aria-current="page"
+                            >🤖 AI</a
+                        >
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <nav id="nav-desktop" aria-label="Main Navigation">
+            <ul>
+                <li>
+                    <a href="index.html">CreatorLink</a>
+                </li>
+
+                <!-- CONNECT with dropdown -->
+                <li class="dropdown">
+                    <a href="community_home.html">Community ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="community_home.html">Creators</a></li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html">Grow</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="portfoliohome.html">Portfolio</a></li>
+                <li><a href="newshome.html">News</a></li>
+                <li><a href="about_us.html">About Us</a></li>
+                <li><a href="implementation_rationale.html">Rationale</a></li>
+                <li>
+                    <a href="genai_mt_acknowledgement.html" aria-current="page"
+                        >AI</a
+                    >
+                </li>
+            </ul>
+        </nav>
+
+        <main>
+            <div class="return-btn-container">
+                <button id="return-btn">← Back</button>
+            </div>
+            <div class="container">
+                <header>
+                    <h1>GenAI</h1>
+                </header>
+                <div class="info-section">
+                    <h2>1. Overview of usage</h2>
+
+                    <div class="entry">
+                        <h3>Tool - Chat GPT</h3>
+                        <section class="feature">
+                            <h4><strong>22nd October 2025</strong></h4>
+
+                            <h4><strong>Use/Purpose:</strong></h4>
+                            <p>Page styling</p>
+
+                            <h4><strong>Prompt Summary:</strong></h4>
+                            <p>
+                                "Can you help me to adjust my current code to
+                                style my page to match the aesthetic..
+                            </p>
+
+                            <h4><strong>Section Affected:</strong></h4>
+                            <p>index.html, index.css</p>
+                        </section>
+                        <section class="feature">
+                            <h4><strong>22nd October 2025</strong></h4>
+
+                            <h4><strong>Use/Purpose:</strong></h4>
+                            <p>Nav bar styling</p>
+
+                            <h4><strong>Prompt Summary:</strong></h4>
+                            <p>
+                                "Can you help me to adjust my current code to
+                                style my nav bar to match the aesthetic..
+                            </p>
+
+                            <h4><strong>Section Affected:</strong></h4>
+                            <p>components.css</p>
+                        </section>
+                        <section class="feature">
+                            <h4><strong>24th October 2025</strong></h4>
+
+                            <h4><strong>Use/Purpose:</strong></h4>
+                            <p>Generating features</p>
+
+                            <h4><strong>Prompt Summary:</strong></h4>
+                            <p>
+                                "Can you generate and explain code that creates
+                                cards to display creators with functionality to
+                                view their portfolio and connect with them...
+                            </p>
+
+                            <h4><strong>Section Affected:</strong></h4>
+                            <p>Files for community_home</p>
+                        </section>
+                        <section class="feature">
+                            <h4><strong>24th October 2025</strong></h4>
+
+                            <h4><strong>Use/Purpose:</strong></h4>
+                            <p>Generating features</p>
+
+                            <h4><strong>Prompt Summary:</strong></h4>
+                            <p>
+                                "Can you generate and explain code that creates
+                                a chat feature...
+                            </p>
+
+                            <h4><strong>Section Affected:</strong></h4>
+                            <p>All files for chat page</p>
+                        </section>
+                        <section class="feature">
+                            <h4><strong>25th October 2025</strong></h4>
+
+                            <h4><strong>Use/Purpose:</strong></h4>
+                            <p>Generating features</p>
+
+                            <h4><strong>Prompt Summary:</strong></h4>
+                            <p>
+                                "Can you help me to generate and explain code
+                                that generates resource cards and allows users
+                                to save, unsave, and create their own
+                            </p>
+
+                            <h4><strong>Section Affected:</strong></h4>
+                            <p>All files for resource page</p>
+                        </section>
+                        <section class="feature">
+                            <h4><strong>27th October 2025</strong></h4>
+
+                            <h4><strong>Use/Purpose:</strong></h4>
+                            <p>Generating features</p>
+
+                            <h4><strong>Prompt Summary:</strong></h4>
+                            <p>
+                                "Can you help me to generate and explain code
+                                that generates a portfolio page with features
+                                such as...
+                            </p>
+
+                            <h4><strong>Section Affected:</strong></h4>
+                            <p>All files for portfolio page</p>
+                        </section>
+                        <section class="feature">
+                            <h4><strong>28th October 2025</strong></h4>
+
+                            <h4><strong>Use/Purpose:</strong></h4>
+                            <p>Generating footer style</p>
+
+                            <h4><strong>Prompt Summary:</strong></h4>
+                            <p>
+                                "Can you help me to generate and explain code
+                                that styles the footer to match the aesthetic
+                                of../p>
+                            </p>
+
+                            <h4><strong>Section Affected:</strong></h4>
+                            <p>All files</p>
+                        </section>
+                        <section class="feature">
+                            <h4><strong>1st November 2025</strong></h4>
+
+                            <h4><strong>Use/Purpose:</strong></h4>
+                            <p>Generating features</p>
+
+                            <h4><strong>Prompt Summary:</strong></h4>
+                            <p>
+                                "Can you help me to generate and explain code
+                                that generates a community news pages that
+                                allows users to...
+                            </p>
+
+                            <h4><strong>Section Affected:</strong></h4>
+                            <p>All files for news page</p>
+                        </section>
+
+                        <section class="feature">
+                            <h4><strong>1st November 2025</strong></h4>
+
+                            <h4><strong>Use/Purpose:</strong></h4>
+                            <p>Refining code</p>
+
+                            <h4><strong>Prompt Summary:</strong></h4>
+                            <p>
+                                "Can you help me to check my current code and
+                                suggest any changes without changing the
+                                functionality or overall styling"
+                            </p>
+
+                            <h4><strong>Section Affected:</strong></h4>
+                            <p>All files</p>
+                        </section>
+                        <section class="feature">
+                            <h4><strong>"1st November" 2025</strong></h4>
+
+                            <h4><strong>Use/Purpose:</strong></h4>
+                            <p>Accessibility checking</p>
+
+                            <h4><strong>Prompt Summary:</strong></h4>
+                            <p>
+                                "Can you help me to check my current code and
+                                make any suggestion on improving accessibility"
+                            </p>
+
+                            <h4><strong>Section Affected:</strong></h4>
+                            <p>All html files</p>
+                        </section>
+                        <section class="feature">
+                            <h4><strong>1st November</strong></h4>
+
+                            <h4><strong>Use/Purpose:</strong></h4>
+                            <p>Generating script</p>
+
+                            <h4><strong>Prompt Summary:</strong></h4>
+                            <p>
+                                "Can you help me to write words for an about us
+                                page that covers the following topics...
+                            </p>
+
+                            <h4><strong>Section Affected:</strong></h4>
+                            <p>All files for About Us page</p>
+                        </section>
+                        <section class="feature">
+                            <h4><strong>2nd November 2025</strong></h4>
+
+                            <h4><strong>Use/Purpose:</strong></h4>
+                            <p>Refining</p>
+
+                            <h4><strong>Prompt Summary:</strong></h4>
+                            <p>
+                                "Can you help me to refine my current code and
+                                suggest changes to structure the page better"
+                            </p>
+
+                            <h4><strong>Section Affected:</strong></h4>
+                            <p>Files for GenAI and implementation_rationale</p>
+                        </section>
+                    </div>
+                    <div>
+                        <h3>Tool - Claude AI</h3>
+                        <section class="feature">
+                            <h4><strong>30th October 2025</strong></h4>
+
+                            <h4><strong>Use/Purpose:</strong></h4>
+                            <p>
+                                Assist with API integration into current
+                                javascript code
+                            </p>
+
+                            <h4><strong>Prompt Summary:</strong></h4>
+                            <p>
+                                "Can you help me to integrate this API into my
+                                current code while retaining the same
+                                functionality
+                            </p>
+
+                            <h4><strong>Section Affected:</strong></h4>
+                            <p>resource.js, resources.html, resource.css</p>
+                        </section>
+                        <section class="feature">
+                            <h4><strong>31th October 2025</strong></h4>
+
+                            <h4><strong>Use/Purpose:</strong></h4>
+                            <p>
+                                Assist with API integration into current
+                                javascript code
+                            </p>
+
+                            <h4><strong>Prompt Summary:</strong></h4>
+                            <p>
+                                "Can you help me to integrate this API into my
+                                current code while retaining the same
+                                functionality
+                            </p>
+
+                            <h4><strong>Section Affected:</strong></h4>
+                            <p>events.js, events.html, events.css</p>
+                        </section>
+                        <section class="feature">
+                            <h4><strong>1st November 2025</strong></h4>
+
+                            <h4><strong>Use/Purpose:</strong></h4>
+                            <p>Generating features</p>
+
+                            <h4><strong>Prompt Summary:</strong></h4>
+                            <p>
+                                "Can you help me to generate and explain code
+                                that generates a forum page that allows users
+                                to...
+                            </p>
+
+                            <h4><strong>Section Affected:</strong></h4>
+                            <p>All files for forum page</p>
+                        </section>
+                    </div>
+                </div>
+                <div class="info-section">
+                    <section>
+                        <h2>2. Context and Purpose</h2>
+                        <p>
+                            The purpose of the task at hand was to design a
+                            website based of a client brief that suited the
+                            values, needs, and features of the client. With the
+                            assistance of AI, my goal was to design and code
+                            this website. Specifically, I was looking code that
+                            I could use, follow along with, and understand. This
+                            is because I am currently still learning the basics
+                            and using AI allowed me to have a more effective and
+                            practical learning experience. I also used AI as a
+                            crosschecker for some of the tasks that required
+                            group work as I was unable to attend some classes in
+                            person. I retained and used my own ideas throughout
+                            the task and AI was used only to teach me how to
+                            code what I envisioned.
+                        </p>
+                    </section>
+                </div>
+                <div class="info-section">
+                    <section>
+                        <h2>3. Critical Decision-Making and Ownership</h2>
+                        <p>
+                            I stayed in control of the process by remaining in
+                            charge of the design and layout of the website. When
+                            ChatGPT was used to generate code I engaged with the
+                            code by trying to understand it. I asked follow up
+                            questions such as "can you explain.." and I
+                            continued to refine the code through prompts such as
+                            "can you also make it responsive for both mobile and
+                            desktops" so it meets the client's/user's needs.
+                            Additionally, I verified if the code worked and if
+                            it didnt, I would prompt to further refine it.
+                            Another example is styling for separate pages. The
+                            code that I intially received from ChatGPT directed
+                            me to use different styling for each page. However,
+                            I refined this process further by matching the css
+                            styling with the other pages to ensure consistency.
+                        </p>
+                    </section>
+                </div>
+                <div class="info-section">
+                    <section>
+                        <h2>4. Accuracy, Bias, and Ethical Awareness</h2>
+                        <p>
+                            The code generated by ChatGPT was immediately tested
+                            after implementation and assessed for
+                            responsiveness, ethics, and accessibility. Any
+                            issues that were found or code that implemented
+                            design flaws such as fixed heights were rejected and
+                            further worked on until the code was accurate.
+                            Furthermore, the accessibility of the developed code
+                            was tested to meet basic usability and accessibility
+                            principles.
+                        </p>
+                    </section>
+                </div>
+                <div class="info-section">
+                    <section>
+                        <h2>5. Privacy and Sensitive Content</h2>
+                        <p>
+                            No confidential or identifiable information was
+                            obtained or used in prompts.
+                        </p>
+                    </section>
+                </div>
+                <div class="info-section">
+                    <section>
+                        <h2>6. Reflection on Learning</h2>
+                        <p>
+                            The use of AI tools in this task supported my
+                            learning and understanding of the task as I was able
+                            to get exposure to code that I wouldn't normally
+                            know to write or format. This exposure allowed me to
+                            further my learning as I was able to use it to
+                            practically learn and breakdown parts of code to
+                            understand how it all works. It also taught me the
+                            innaccuracies of AI and how it is important to
+                            constantly refine and monitor the useability of the
+                            code it provides. As well as the importantce of
+                            engaging with the code to tailor it towards the
+                            needs of the client/user.
+                        </p>
+                    </section>
+                </div>
+                <div class="info-section">
+                    <section>
+                        <h2>7. Attribution and Final Statement</h2>
+                        <p>
+                            I used ChatGPT to support my learning by generating,
+                            refining, and troubleshooting code. As well as
+                            acting as a crosschecker peer for activities. All
+                            outputs were critically reviewed, adapted where
+                            appropriate, and integrated thoughtfully. I
+                            maintained control and ensured that all final work
+                            reflected my understanding and capabilities
+                        </p>
+                    </section>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer Section -->
+        <footer class="footer-banner">
+            <div class="footer-overlay"></div>
+            <div class="footer-content">
+                <p>&copy; 2025 Creator Link</p>
+
+                <nav aria-label="Footer Navigation">
+                    <ul class="footer-nav">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="community_home.html">Community</a></li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                        <li><a href="portfoliohome.html">Portfolio</a></li>
+                        <li><a href="newshome.html">News</a></li>
+                        <li><a href="about_us.html">About Us</a></li>
+                        <li>
+                            <a href="implementation_rationale.html"
+                                >Rationale</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="genai_mt_acknowledgement.html"
+                                aria-current="page"
+                                >GenAI</a
+                            >
+                        </li>
+                    </ul>
+                </nav>
+
+                <p>
+                    We are committed to fostering an inclusive, ethical, and
+                    supportive community.
+                </p>
+                <p>
+                    <a
+                        href="about_us.html"
+                        aria-label="Learn more about Creator Link"
+                    >
+                        Learn more about Creator Link</a
+                    >.
+                </p>
+
+                <a
+                    href="#top"
+                    class="back-to-top"
+                    aria-label="Back to top of page"
+                    >↑ Back to Top</a
+                >
+            </div>
+        </footer>
+
+        <script src="js/returnpage.js"></script>
+        <script src="js/nav.js" defer></script>
+    </body>
+</html>

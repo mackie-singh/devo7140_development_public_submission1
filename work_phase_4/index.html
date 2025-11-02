@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <!-- CSS Linking -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/layout.css" />
+        <link rel="stylesheet" href="css/components.css" />
+        <link rel="stylesheet" href="css/page_css/index.css" />
+        <link rel="stylesheet" href="css/component_skeletons/button.css" />
+        <link rel="stylesheet" href="css/component_skeletons/footer.css" />
+        <link
+            rel="icon"
+            type="image/x-icon"
+            href="assets/favicon_io/favicon.ico"
+        />
+
+        <title>Creator Link</title>
+    </head>
+    <body>
+        <!-- MOBILE NAVIGATION -->
+        <nav id="nav-mobile" aria-label="Main Navigation">
+            <!-- Hamburger button -->
+            <button
+                id="menu-toggle"
+                aria-controls="mobile-menu"
+                aria-expanded="false"
+                aria-label="Open main menu"
+                class="menu-toggle"
+            >
+                <span aria-hidden="true" class="menu-icon"></span>
+            </button>
+
+            <!-- Overlay for background dim -->
+            <div id="menu-overlay" class="menu-overlay"></div>
+
+            <!-- Slide-out side menu -->
+            <div id="mobile-menu" class="mobile-menu">
+                <ul>
+                    <li>
+                        <a href="index.html" aria-current="page">🏠 Home</a>
+                    </li>
+                    <li>
+                        <button
+                            class="submenu-toggle"
+                            aria-expanded="false"
+                            aria-controls="community-submenu"
+                        >
+                            🫂 Community ▾
+                        </button>
+                        <ul id="community-submenu" class="submenu">
+                            <li>
+                                <a href="community_home.html">📷 Creators</a>
+                            </li>
+                            <li><a href="connect_messages.html">💬 Chat</a></li>
+                            <li><a href="resources.html">🪴 Grow</a></li>
+                            <li><a href="events.html">🎫 Events</a></li>
+                            <li><a href="forum.html">📜 Forum</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="portfoliohome.html">🧙‍♂️ Portfolio</a></li>
+                    <li><a href="newshome.html">📰 News</a></li>
+                    <li><a href="about_us.html">✨ About Us</a></li>
+                    <li>
+                        <a href="implementation_rationale.html">⚖️ Rationale</a>
+                    </li>
+                    <li><a href="genai_mt_acknowledgement.html">🤖 AI</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <nav id="nav-desktop" aria-label="Main Navigation">
+            <ul>
+                <li>
+                    <a href="index.html" aria-current="page">CreatorLink</a>
+                </li>
+
+                <!-- CONNECT with dropdown -->
+                <li class="dropdown">
+                    <a href="community_home.html">Community ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="community_home.html">Creators</a></li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html">Grow</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="portfoliohome.html">Portfolio</a></li>
+                <li><a href="newshome.html">News</a></li>
+                <li><a href="about_us.html">About Us</a></li>
+                <li><a href="implementation_rationale.html">Rationale</a></li>
+                <li><a href="genai_mt_acknowledgement.html">AI</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <div class="container">
+                <!-- Banner Section -->
+                <header class="banner">
+                    <div class="banner-image">
+                        <img
+                            src="assets/creatorimage.webp"
+                            alt="3 female creators creating content"
+                        />
+                        <!--image credit: https://blog.hubspot.com/marketing/5-habits-of-highly-successful-content-creators-list -->
+                    </div>
+
+                    <div class="banner-content">
+                        <h1>Creator Link</h1>
+                        <p class="hero-text">
+                            Create, share, communicate, and level up! Welcome to
+                            Creators Link where you can express both your art
+                            and who you are — all within an amazing, supportive,
+                            and uplifting community. We want to get to know you
+                            and your art!
+                        </p>
+                        <a href="portfoliohome.html" class="btn action-btn"
+                            >Manage Account</a
+                        >
+                    </div>
+                </header>
+
+                <div class="page-content">
+                    <section class="community-stats">
+                        <h2>Community Stats</h2>
+                        <div class="stats-container">
+                            <div class="stat">
+                                <span class="stat-icon" aria-hidden="true"
+                                    >🎨</span
+                                >
+                                <span class="stat-number">120</span>
+                                <span class="stat-label"
+                                    >Content Pieces Shared</span
+                                >
+                            </div>
+                            <div class="stat">
+                                <span class="stat-icon" aria-hidden="true"
+                                    >💬</span
+                                >
+                                <span class="stat-number">450</span>
+                                <span class="stat-label">Connections Made</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-icon" aria-hidden="true"
+                                    >🌍</span
+                                >
+                                <span class="stat-number">35</span>
+                                <span class="stat-label"
+                                    >Countries Represented</span
+                                >
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="latest-news">
+                        <h2>Latest Updates</h2>
+                        <div class="news-list">
+                            <article>
+                                <h3>
+                                    🎨 Workshop: Building Your Online Portfolio
+                                </h3>
+                                <p>
+                                    Join us on November 10th for a free virtual
+                                    workshop on creative presentation.
+                                </p>
+                                <a href="events.html" class="btn action-btn"
+                                    >Learn More</a
+                                >
+                            </article>
+
+                            <article>
+                                <h3>
+                                    🌍 Community Challenge: "Creative
+                                    Sustainability"
+                                </h3>
+                                <p>
+                                    Submit eco-inspired art and win a feature in
+                                    our monthly newsletter!
+                                </p>
+                                <a href="newshome.html" class="btn action-btn"
+                                    >View Challenge</a
+                                >
+                            </article>
+                        </div>
+                    </section>
+
+                    <section class="testimonials">
+                        <h2>What Our Members Say</h2>
+
+                        <div class="testimonial">
+                            <img
+                                src="assets/creator_pics/lensbyliam.jpg"
+                                alt="Photo of Jamie L., Visual Artist"
+                                class="testimonial-img"
+                            />
+                            <!--image credit: https://unsplash.com/photos/woman-in-red-and-white-plaid-shirt-and-blue-denim-jeans-holding-black-and-white-camera-dKsA5xl8Ygo-->
+                            <blockquote>
+                                “Creator Link helped me connect with mentors who
+                                guided me through my first exhibition.”
+                                <cite>— Jamie L., Visual Artist</cite>
+                            </blockquote>
+                        </div>
+
+                        <div class="testimonial">
+                            <img
+                                src="assets/creator_pics/beatsbyben.jpg"
+                                alt="Photo of Ben, Music Producer"
+                                class="testimonial-img"
+                            />
+                            <!--image credit: https://unsplash.com/photos/man-in-black-zip-up-jacket-p5BoBF0XJUA-->
+                            <blockquote>
+                                “A space that celebrates individuality and
+                                collaboration equally — it’s inspiring.”
+                                <cite>— Ben, Music Producer</cite>
+                            </blockquote>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer Section -->
+        <footer class="footer-banner">
+            <div class="footer-overlay"></div>
+            <div class="footer-content">
+                <p>&copy; 2025 Creator Link</p>
+
+                <nav aria-label="Footer Navigation">
+                    <ul class="footer-nav">
+                        <li>
+                            <a href="index.html" aria-current="page">Home</a>
+                        </li>
+                        <li><a href="community_home.html">Community</a></li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                        <li><a href="portfoliohome.html">Portfolio</a></li>
+                        <li><a href="newshome.html">News</a></li>
+                        <li><a href="about_us.html">About Us</a></li>
+                        <li><a href="implementation_rationale.html">Rationale</a></li>
+                        <li><a href="genai_mt_acknowledgement.html">GenAI</a></li>
+                    </ul>
+                </nav>
+
+                <p>
+                    We are committed to fostering an inclusive, ethical, and
+                    supportive community.
+                </p>
+                <p>
+                    <a
+                        href="about_us.html"
+                        aria-label="Learn more about Creator Link"
+                    >
+                        Learn more about Creator Link</a
+                    >.
+                </p>
+
+                <a
+                    href="#top"
+                    class="back-to-top"
+                    aria-label="Back to top of page"
+                    >↑ Back to Top</a
+                >
+            </div>
+        </footer>
+
+        <script src="js/nav.js" defer></script>
+    </body>
+</html>

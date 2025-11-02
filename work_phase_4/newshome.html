@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <!-- CSS Linking -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/layout.css" />
+        <link rel="stylesheet" href="css/components.css" />
+        <link rel="stylesheet" href="css/page_css/index.css" />
+        <link rel="stylesheet" href="css/component_skeletons/button.css" />
+        <link rel="stylesheet" href="css/component_skeletons/footer.css" />
+        <link rel="stylesheet" href="css/page_css/news.css" />
+        <link
+            rel="icon"
+            type="image/x-icon"
+            href="assets/favicon_io/favicon.ico"
+        />
+
+        <title>News</title>
+    </head>
+    <body>
+        <!-- MOBILE NAVIGATION -->
+        <nav id="nav-mobile" aria-label="Main Navigation">
+            <!-- Hamburger button -->
+            <button
+                id="menu-toggle"
+                aria-controls="mobile-menu"
+                aria-expanded="false"
+                aria-label="Open main menu"
+                class="menu-toggle"
+            >
+                <span aria-hidden="true" class="menu-icon"></span>
+            </button>
+
+            <!-- Overlay for background dim -->
+            <div id="menu-overlay" class="menu-overlay"></div>
+
+            <!-- Slide-out side menu -->
+            <div id="mobile-menu" class="mobile-menu">
+                <ul>
+                    <li>
+                        <a href="index.html">🏠 Home</a>
+                    </li>
+                    <li>
+                        <button
+                            class="submenu-toggle"
+                            aria-expanded="false"
+                            aria-controls="community-submenu"
+                        >
+                            🫂 Community ▾
+                        </button>
+                        <ul id="community-submenu" class="submenu">
+                            <li>
+                                <a href="community_home.html">📷 Creators</a>
+                            </li>
+                            <li><a href="connect_messages.html">💬 Chat</a></li>
+                            <li><a href="resources.html">🪴 Grow</a></li>
+                            <li><a href="events.html">🎫 Events</a></li>
+                            <li><a href="forum.html">📜 Forum</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="portfoliohome.html">🧙‍♂️ Portfolio</a></li>
+                    <li>
+                        <a href="newshome.html" aria-current="page">📰 News</a>
+                    </li>
+                    <li><a href="about_us.html">✨ About Us</a></li>
+                    <li>
+                        <a href="implementation_rationale.html">⚖️ Rationale</a>
+                    </li>
+                    <li><a href="genai_mt_acknowledgement.html">🤖 AI</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <nav id="nav-desktop" aria-label="Main Navigation">
+            <ul>
+                <li>
+                    <a href="index.html">CreatorLink</a>
+                </li>
+
+                <!-- CONNECT with dropdown -->
+                <li class="dropdown">
+                    <a href="community_home.html">Community ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="community_home.html">Creators</a></li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html">Grow</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="portfoliohome.html">Portfolio</a></li>
+                <li><a href="newshome.html" aria-current="page">News</a></li>
+                <li><a href="about_us.html">About Us</a></li>
+                <li><a href="implementation_rationale.html">Rationale</a></li>
+                <li><a href="genai_mt_acknowledgement.html">AI</a></li>
+            </ul>
+        </nav>
+
+        <main class="news-page" role="main">
+            <div class="return-btn-container">
+                <button id="return-btn">← Back</button>
+            </div>
+            <!-- 🧭 News Header -->
+            <header class="news-header">
+                <h1>Community News</h1>
+                <p id="news-desc">
+                    Stay up to date with the latest stories, creator highlights,
+                    and updates.
+                </p>
+
+                <nav
+                    class="news-filters"
+                    aria-label="Filter news by category"
+                    role="navigation"
+                >
+                    <button
+                        class="filter-btn active"
+                        data-category="all"
+                        aria-pressed="true"
+                    >
+                        All
+                    </button>
+                    <button
+                        class="filter-btn"
+                        data-category="events"
+                        aria-pressed="false"
+                    >
+                        Events
+                    </button>
+                    <button
+                        class="filter-btn"
+                        data-category="spotlight"
+                        aria-pressed="false"
+                    >
+                        Spotlights
+                    </button>
+                    <button
+                        class="filter-btn"
+                        data-category="updates"
+                        aria-pressed="false"
+                    >
+                        Platform Updates
+                    </button>
+                </nav>
+            </header>
+
+            <!-- News Grid -->
+            <section class="news-grid" aria-label="Community news articles">
+                <article class="news-card" data-category="events">
+                    <img
+                        src="assets/newspage/creatormeet.jpg"
+                        alt="Group of creators networking at a local event"
+                    />
+                    <!--https://www.eventbrite.com/o/atx-creator-meetups-101542640481 -->
+                    <div class="news-content">
+                        <h3>Local Creator Meetups Expand Nationwide</h3>
+                        <p>
+                            What started as a small meetup in NYC is now
+                            spreading to 10+ cities across the country.
+                        </p>
+                        <a
+                            href="#"
+                            class="read-more-btn"
+                            data-modal-id="modal-meetup"
+                            >Read More</a
+                        >
+                    </div>
+
+                    <!-- Hidden full content -->
+                    <div id="modal-meetup" class="modal-content-hidden">
+                        <h2>Local Creator Meetups Expand Nationwide</h2>
+                        <img
+                            src="assets/newspage/creatormeet.jpg"
+                            alt="Group of creators networking at a local event"
+                        />
+                        <!--https://www.eventbrite.com/o/atx-creator-meetups-101542640481 -->
+                        <p>
+                            What started as a small meetup in New York City has
+                            quickly grown into a nationwide network. Creators in
+                            over 10 cities are now hosting events to share
+                            ideas, collaborate on projects, and support each
+                            other's growth. These meetups foster meaningful
+                            professional connections and friendships.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="news-card" data-category="spotlight">
+                    <img
+                        src="assets/newspage/linaspotlight.jpeg"
+                        alt="Portrait of creator Lina smiling at her workspace"
+                    />
+                    <!--https://memberful.com/blog/digital-creator/ -->
+                    <div class="news-content">
+                        <h3>Spotlight: Meet Lina, Empowering New Voices</h3>
+                        <p>
+                            Lina shares how she grew her following by staying
+                            authentic and helping others grow.
+                        </p>
+                        <a
+                            href="#"
+                            class="read-more-btn"
+                            data-modal-id="modal-lina"
+                            >Read More</a
+                        >
+                    </div>
+
+                    <div id="modal-lina" class="modal-content-hidden">
+                        <h2>Spotlight: Meet Lina, Empowering New Voices</h2>
+                        <img
+                            src="assets/newspage/linaspotlight.jpeg"
+                            alt="Portrait of creator Lina smiling at her workspace"
+                        />
+                        <!--https://memberful.com/blog/digital-creator/ -->
+                        <p>
+                            Lina has been an inspiring voice in the creator
+                            community, helping emerging creators find their
+                            unique voices. She offers mentorship, practical
+                            tips, and collaborative projects that encourage
+                            authentic content creation.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="news-card" data-category="updates">
+                    <img
+                        src="assets/newspage/update.webp"
+                        alt="Illustration showing new content discovery features"
+                    />
+                    <!--https://www.dreamstime.com/illustration/update.html -->
+                    <div class="news-content">
+                        <h3>Platform Update: Smarter Content Discovery</h3>
+                        <p>
+                            We’ve rolled out a new algorithm that helps you find
+                            creators who truly match your interests.
+                        </p>
+                        <a
+                            href="#"
+                            class="read-more-btn"
+                            data-modal-id="modal-update"
+                            >Read More</a
+                        >
+                    </div>
+
+                    <div id="modal-update" class="modal-content-hidden">
+                        <h2>Platform Update: Smarter Content Discovery</h2>
+                        <img
+                            src="assets/newspage/update.webp"
+                            alt="Illustration of the words 'new update' with a bell icon"
+                        />
+                        <!--https://www.dreamstime.com/illustration/update.html -->
+                        <p>
+                            Our platform now offers smarter content discovery
+                            powered by advanced algorithms. Users can find
+                            creators, communities, and projects that align
+                            closely with their interests. Explore the new
+                            features and personalize your feed for an enhanced
+                            experience.
+                        </p>
+                    </div>
+                </article>
+            </section>
+
+            <!-- 🌟 Featured Story -->
+            <article class="featured-news" aria-labelledby="featured-title">
+                <img
+                    src="assets/newspage/creatorfest.jpg"
+                    alt="Audience enjoying CreatorFest 2025 live event"
+                />
+                <!--image credit: https://creatorfest.com/stages-2024/ -->
+                <div class="featured-info">
+                    <h2 id="featured-title">
+                        CreatorFest 2025: Bigger, Brighter, Bolder
+                    </h2>
+                    <p>
+                        Get ready for the largest creator gathering yet. New
+                        workshops, panels, and collaborations are coming your
+                        way!
+                    </p>
+                    <!-- Updated button to open modal -->
+                    <a
+                        href="#"
+                        class="read-more-btn"
+                        data-modal-id="creatorfest-modal"
+                        >Read More</a
+                    >
+                </div>
+            </article>
+
+            <!-- Hidden Modal Content -->
+            <div id="creatorfest-modal" class="modal-content-hidden">
+                <h2>CreatorFest 2025: Bigger, Brighter, Bolder</h2>
+                <img
+                    src="assets/newspage/creatorfest.jpg"
+                    alt="Audience enjoying CreatorFest 2025 live event"
+                />
+                <!--https://creatorfest.com/stages-2024/ -->
+                <p>
+                    Experience the ultimate celebration of creators at
+                    CreatorFest 2025! Attend workshops, panel discussions, and
+                    live events featuring your favorite creators. Connect with a
+                    vibrant community of innovators, discover new tools, and
+                    collaborate on exciting projects. Whether you're a seasoned
+                    creator or just starting out, there’s something for
+                    everyone!
+                </p>
+                <p>
+                    Date: June 15-17, 2025<br />
+                    Location: Innovation Center, Downtown City
+                </p>
+            </div>
+        </main>
+
+        <!-- News Modal -->
+        <div id="news-modal" class="news-modal" aria-hidden="true">
+            <div
+                class="news-modal-content"
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby="modal-title"
+            >
+                <button class="news-modal-close" aria-label="Close">
+                    &times;
+                </button>
+                <h2 id="modal-title"></h2>
+                <img id="modal-img" src="" alt="" />
+                <p id="modal-text"></p>
+            </div>
+        </div>
+
+        <!-- Footer Section -->
+        <footer class="footer-banner">
+            <div class="footer-overlay"></div>
+            <div class="footer-content">
+                <p>&copy; 2025 Creator Link</p>
+
+                <nav aria-label="Footer Navigation">
+                    <ul class="footer-nav">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="community_home.html">Community</a></li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                        <li><a href="portfoliohome.html">Portfolio</a></li>
+                        <li>
+                            <a href="newshome.html" aria-current="page">News</a>
+                        </li>
+                        <li><a href="about_us.html">About Us</a></li>
+                        <li>
+                            <a href="implementation_rationale.html"
+                                >Rationale</a
+                            >
+                        </li>
+                        <li>
+                            <a href="genai_mt_acknowledgement.html">GenAI</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <p>
+                    We are committed to fostering an inclusive, ethical, and
+                    supportive community.
+                </p>
+                <p>
+                    <a
+                        href="about_us.html"
+                        aria-label="Learn more about Creator Link"
+                    >
+                        Learn more about Creator Link</a
+                    >.
+                </p>
+
+                <a
+                    href="#top"
+                    class="back-to-top"
+                    aria-label="Back to top of page"
+                    >↑ Back to Top</a
+                >
+            </div>
+        </footer>
+        <script src="js/returnpage.js"></script>
+        <script src="js/news.js"></script>
+        <script src="js/nav.js" defer></script>
+    </body>
+</html>

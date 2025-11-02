@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- CSS Linking -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/layout.css" />
+        <link rel="stylesheet" href="css/components.css" />
+        <link rel="stylesheet" href="css/page_css/aboutus.css" />
+        <link rel="stylesheet" href="css/component_skeletons/button.css" />
+        <link rel="stylesheet" href="css/component_skeletons/footer.css" />
+
+        <link
+            rel="icon"
+            type="image/x-icon"
+            href="assets/favicon_io/favicon.ico"
+        />
+        <!-- New -->
+
+        <title>About Us</title>
+    </head>
+    <body>
+        <!-- MOBILE NAVIGATION -->
+        <nav id="nav-mobile" aria-label="Main Navigation">
+            <!-- Hamburger button -->
+            <button
+                id="menu-toggle"
+                aria-controls="mobile-menu"
+                aria-expanded="false"
+                aria-label="Open main menu"
+                class="menu-toggle"
+            >
+                <span aria-hidden="true" class="menu-icon"></span>
+            </button>
+
+            <!-- Overlay for background dim -->
+            <div id="menu-overlay" class="menu-overlay"></div>
+
+            <!-- Slide-out side menu -->
+            <div id="mobile-menu" class="mobile-menu">
+                <ul>
+                    <li>
+                        <a href="index.html">🏠 Home</a>
+                    </li>
+                    <li>
+                        <button
+                            class="submenu-toggle"
+                            aria-expanded="false"
+                            aria-controls="community-submenu"
+                        >
+                            🫂 Community ▾
+                        </button>
+                        <ul id="community-submenu" class="submenu">
+                            <li>
+                                <a href="community_home.html">📷 Creators</a>
+                            </li>
+                            <li><a href="connect_messages.html">💬 Chat</a></li>
+                            <li><a href="resources.html">🪴 Grow</a></li>
+                            <li><a href="events.html">🎫 Events</a></li>
+                            <li><a href="forum.html">📜 Forum</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="portfoliohome.html">🧙‍♂️ Portfolio</a></li>
+                    <li><a href="newshome.html">📰 News</a></li>
+                    <li><a href="about_us.html" aria-current="page">✨ About Us</a></li>
+                    <li>
+                        <a href="implementation_rationale.html">⚖️ Rationale</a>
+                    </li>
+                    <li><a href="genai_mt_acknowledgement.html">🤖 AI</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <nav id="nav-desktop" aria-label="Main Navigation">
+            <ul>
+                <li>
+                    <a href="index.html" >CreatorLink</a>
+                </li>
+
+                <!-- CONNECT with dropdown -->
+                <li class="dropdown">
+                    <a href="community_home.html">Community ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="community_home.html">Creators</a></li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html">Grow</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="portfoliohome.html">Portfolio</a></li>
+                <li><a href="newshome.html">News</a></li>
+                <li><a href="about_us.html" aria-current="page">About Us</a></li>
+                <li><a href="implementation_rationale.html">Rationale</a></li>
+                <li><a href="genai_mt_acknowledgement.html">AI</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <div class="container">
+                <div class="return-btn-container">
+                    <button id="return-btn">← Back</button>
+                </div>
+                <header class="aboutus-header">
+                    <h1>About Creator Link</h1>
+                </header>
+
+                <section class="aboutcontainer">
+                    <h2>Who We Are</h2>
+                    <p>
+                        We are <strong>Creator Link</strong> — a Australia-based
+                        platform built by creators, for creators. Our mission is
+                        simple: to connect, empower, and celebrate individuals
+                        from all backgrounds who share a passion for making
+                        something meaningful. Whether you’re an artist, writer,
+                        musician, filmmaker, designer, or creative thinker, this
+                        is your space to grow, collaborate, and be inspired.
+                    </p>
+                </section>
+                <section class="aboutcontainer">
+                    <h2>Our Purpose</h2>
+                    <p>
+                        Creator Link was founded on the belief that creativity
+                        thrives in community. We provide a platform where
+                        creators can showcase their work, gain constructive
+                        feedback, and collaborate with others in a safe and
+                        encouraging environment. We believe that every creator —
+                        regardless of skill level, background, identity, or
+                        experience — deserves to have their voice heard and
+                        their work valued.
+                    </p>
+                </section>
+                <section class="aboutcontainer">
+                    <h2>A Supportive & Inclusive Community</h2>
+                    <p>
+                        At the heart of Creator Link is our commitment to
+                        building a supportive, inclusive, and welcoming
+                        environment. We celebrate diversity and believe that
+                        creativity is strongest when everyone feels safe to
+                        express themselves authentically. This is a community
+                        where encouragement replaces competition, and
+                        collaboration takes priority over comparison.
+                    </p>
+                    <p>
+                        We have a zero-tolerance policy for hate speech,
+                        discrimination, harassment, or any form of toxic
+                        behavior. Everyone deserves to create, learn, and share
+                        without fear of judgment or exclusion. Our moderation
+                        and community guidelines are designed to protect that
+                        positive space, ensuring that Creator Link remains a
+                        platform where respect and kindness are the foundation
+                        of every interaction.
+                    </p>
+                </section>
+                <section class="aboutcontainer">
+                    <h2>What You Can Expect</h2>
+                    <p>
+                        On Creator Link, you can connect with like-minded
+                        creators, chat, collaborate on projects, share
+                        resources, and discover local creative events. Whether
+                        you’re looking to find inspiration, make friends, or
+                        simply have a place to express your ideas — you belong
+                        here.
+                    </p>
+                    <p>
+                        Our goal is not just to connect you to other creators,
+                        but to help you grow as one. We’re constantly improving
+                        and adding new features to make this space more
+                        interactive, inclusive, and empowering. Together, we can
+                        build a community that uplifts and inspires — one
+                        connection at a time.
+                    </p>
+                </section>
+                <section class="aboutcontainer">
+                    <h2>Community Guidelines</h2>
+                    <p>
+                        To ensure Creator Link remains a safe, supportive, and
+                        inspiring space for everyone, all members of our
+                        community are expected to follow these simple but
+                        important principles:
+                    </p>
+
+                    <ul>
+                        <li>
+                            <strong>Be Respectful:</strong> Treat all creators
+                            with kindness, empathy, and understanding — even
+                            when opinions differ.
+                        </li>
+                        <li>
+                            <strong>Be Inclusive:</strong> Embrace diversity in
+                            all its forms. Discrimination, hate speech, or
+                            harassment of any kind will not be tolerated.
+                        </li>
+                        <li>
+                            <strong>Be Constructive:</strong> Offer feedback
+                            that uplifts and encourages growth. Critique ideas,
+                            not individuals.
+                        </li>
+                        <li>
+                            <strong>Be Authentic:</strong> Share your own
+                            creations, give credit where it’s due, and engage
+                            with honesty and integrity.
+                        </li>
+                        <li>
+                            <strong>Be Supportive:</strong> Celebrate others’
+                            successes, encourage collaboration, and help foster
+                            a sense of belonging.
+                        </li>
+                        <li>
+                            <strong>Be Safe:</strong> Protect your privacy and
+                            respect the privacy of others. Report inappropriate
+                            behavior so we can maintain a healthy community.
+                        </li>
+                    </ul>
+
+                    <p>
+                        By joining Creator Link, you’re helping us create a
+                        community built on trust, creativity, and compassion.
+                        Together, we can make this a space where everyone feels
+                        seen, valued, and inspired to keep creating.
+                    </p>
+                </section>
+                <section class="aboutcontainer">
+                    <h2>Join Us</h2>
+                    <p>
+                        If you believe in creativity, kindness, and
+                        collaboration — you’re in the right place. Join Creator
+                        Link and help us shape a community that celebrates every
+                        story, every idea, and every creator.
+                    </p>
+                </section>
+            </div>
+        </main>
+
+        <!-- Footer Section -->
+        <footer class="footer-banner">
+            <div class="footer-overlay"></div>
+            <div class="footer-content">
+                <p>&copy; 2025 Creator Link</p>
+
+                <nav aria-label="Footer Navigation">
+                    <ul class="footer-nav">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="community_home.html">Community</a></li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                        <li><a href="portfoliohome.html">Portfolio</a></li>
+                        <li><a href="newshome.html">News</a></li>
+                        <li><a href="about_us.html" aria-current="page">About Us</a></li>
+                        <li><a href="implementation_rationale.html">Rationale</a></li>
+                        <li><a href="genai_mt_acknowledgement.html">GenAI</a></li>
+                    </ul>
+                </nav>
+
+                <p>
+                    We are committed to fostering an inclusive, ethical, and
+                    supportive community.
+                </p>
+                <p>
+                    <a
+                        href="about_us.html"
+                        aria-label="Learn more about Creator Link"
+                    >
+                        Learn more about Creator Link</a
+                    >.
+                </p>
+
+                <a
+                    href="#top"
+                    class="back-to-top"
+                    aria-label="Back to top of page"
+                    >↑ Back to Top</a
+                >
+            </div>
+        </footer>
+        <script src="js/returnpage.js"></script>
+        <script src="js/nav.js" defer></script>
+    </body>
+</html>

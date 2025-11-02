@@ -1,0 +1,285 @@
+.banner {
+    display: flex;
+    flex-direction: column-reverse; /* mobile: put image under text */
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: var(--space-5) var(--space-3); /* match the spacing style of other sections */
+    background-color: var(--background-color);
+    width: 100%;
+    box-sizing: border-box; /* ensure padding doesn't break layout */
+    
+}
+
+
+
+
+.banner-image img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-content {
+    max-width: 600px;
+    width: 100%; /* important to prevent flex overflow */
+    text-align: center; /* mobile first */
+}
+
+@media screen and (min-width: 768px) {
+    .banner {
+        flex-direction: row-reverse;
+        justify-content: space-between; /* keeps sections aligned without overflow */
+        gap: 3rem;
+        padding: var(--space-5) var(--space-5);
+    }
+
+    .banner-content {
+        max-width: 500px;
+        text-align: left;
+    }
+
+    .banner-image img {
+        max-width: 350px;
+    }
+}
+
+/*Page content layout*/
+.page-content {
+    max-width: 1200px; /* constrain width */
+    margin: 0 auto; /* center horizontally */
+    padding: var(--space-5) var(--space-3);
+}
+
+/*Community stats*/
+.community-stats {
+    text-align: center;
+    padding: var(--space-5) var(--space-3);
+    background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+    border-radius: 12px;
+    margin-bottom: var(--space-5);
+    
+}
+
+.community-stats h2 {
+    color: var(--primary-color);
+    margin-bottom: var(--space-4);
+}
+
+.stats-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-4);
+}
+
+.stat {
+    background-color: white;
+    border-radius: 50%;
+    padding: var(--space-4);
+    min-width: 160px;
+    min-height: 160px;
+    max-width: 200px;
+    max-height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: default;
+    text-align: center; /* ensures multi-line labels are centered */
+}
+
+.stat:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.stat-icon {
+    font-size: 3rem;
+    margin-bottom: var(--space-3);
+}
+
+.stat-number {
+    font-size: 1.8rem;
+}
+
+.stat-label {
+    font-size: 1rem;
+    margin-top: var(--space-2);
+}
+
+/* Mobile stacking */
+@media screen and (max-width: 767px) {
+    .stats-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* ==============================
+   LATEST NEWS
+   ============================== */
+.latest-news {
+    padding: var(--space-5) var(--space-3);
+    text-align: center;
+    
+}
+
+.latest-news h2 {
+    margin-bottom: var(--space-3);
+    color: var(--primary-color);
+}
+
+.news-list article {
+    margin-bottom: var(--space-4);
+    text-align: left;
+}
+
+.news-list article h3 {
+    font-size: 1.2rem;
+    margin-bottom: var(--space-1);
+}
+
+.news-list article p {
+    font-size: 1rem;
+    color: var(--text-color);
+}
+
+.news-list article a.text-link {
+    color: var(--secondary-color);
+    text-decoration: underline;
+    transition: all 0.3s ease;
+}
+
+.news-list article a.text-link:hover {
+    text-decoration: none;
+}
+
+/* ==============================
+   TESTIMONIALS
+   ============================== */
+.testimonials {
+    padding: var(--space-5) var(--space-3);
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.testimonials blockquote {
+    font-style: italic;
+    font-size: 1rem;
+    margin: var(--space-3) auto;
+    max-width: 600px;
+    color: var(--text-color);
+}
+
+.testimonials cite {
+    display: block;
+    margin-top: 0.5rem;
+    font-weight: bold;
+}
+.testimonials .testimonial {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: var(--space-5);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.testimonials .testimonial-img {
+    width: 100px;
+    height: 100px;      /* same width and height */
+    border-radius: 12px; 
+    object-fit: cover;   /* crops image to fit container without stretching */
+    display: block;      /* ensures proper sizing */
+    flex-shrink: 0;      /* prevents flexbox from shrinking it */
+    margin-bottom: var(--space-2);
+    border: 2px solid var(--primary-color);
+}
+
+/* Optional: side-by-side layout for larger screens */
+@media screen and (min-width: 768px) {
+    .testimonials .testimonial {
+        flex-direction: row;
+        align-items: flex-start;
+        text-align: left;
+        gap: 1.5rem;
+    }
+
+    .testimonials .testimonial-img {
+        width: 100px;
+        height: 100px;
+        margin-bottom: 0;
+    }
+
+    .testimonials blockquote {
+        margin: 0;
+    }
+}
+
+/* ==============================
+   NEWSLETTER
+   ============================== */
+.newsletter {
+    padding: var(--space-5) var(--space-3);
+    text-align: center;
+}
+
+.newsletter h2 {
+    margin-bottom: var(--space-3);
+}
+
+.newsletter p {
+    margin-bottom: var(--space-3);
+    font-size: 1rem;
+    color: var(--text-color);
+}
+
+/* ==============================
+   FOOTER
+   ============================== */
+.footer-banner {
+    background-color: #fff;
+    color: #000;
+    padding: var(--space-4) var(--space-3);
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.footer-nav {
+    list-style: none;
+    padding: 0;
+    margin: var(--space-3) 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.footer-nav li a {
+    color: #000;
+    text-decoration: underline; /* hyperlink at rest */
+    transition: all 0.3s ease;
+}
+
+.footer-nav li a:hover {
+    text-decoration: none; /* hover removes underline */
+}
+
+.back-to-top {
+    display: inline-block;
+    margin-top: var(--space-2);
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-to-top:hover {
+    color: var(--secondary-color);
+}

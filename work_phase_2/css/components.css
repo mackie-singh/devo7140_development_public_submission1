@@ -1,0 +1,460 @@
+/* INTERACTIVE HIGHLIGHTING */
+/* Base Highlight Style */
+/*Code generated and refined using AI (ChatGPT)*/
+.interactive-highlight {
+    position: relative; /* Allows for positioning of extra elements (e.g.,
+tooltip numbers) */
+    background-color: rgba(
+        255,
+        215,
+        0,
+        0.3
+    ); /* Light yellow highlight with 30% transparency */
+    cursor: pointer; /* Changes cursor to indicate interactivity */
+    padding: 2px 5px; /* Adds small space inside the highlight for better readability */
+    border-radius: 5px; /* Rounds the corners slightly for a softer look */
+    transition: background 0.3s ease; /* Smooth transition effect when background changes */
+}
+
+/* Tooltip Styling for Highlighted Text */
+.interactive-highlight::after {
+    content: attr(data-card); /* See the explanation */
+    position: absolute; /* Positions the tooltip relative to the highlighted text */
+    top: -5px; /* Moves the tooltip slightly above the highlighted text */
+    right: -15px; /* Moves the tooltip slightly to the right of the highlighted text */
+    background: var(--accent-color);
+    color: white;
+    font-size: 0.8rem;
+    font-weight: bold;
+    width: 120px; /* Sets a fixed width for the tooltip */
+    height: 30px; /* Sets a fixed height, making the tooltip a perfect circle */
+    display: flex; /* Uses Flexbox to center the text inside the circle */
+    align-items: center; /* Vertically centers the text inside the tooltip */
+    justify-content: center; /* Horizontally centers the text inside the tooltip */
+    border-radius: 10%; /* Creates rounded corners */
+    opacity: 0; /* Initially hides the tooltip */
+    transition: opacity 0.3s ease; /* Smoothly fades in the tooltip by changing the opacity */
+}
+
+/* Show Number on Hover (Desktop) */
+@media (hover: hover) {
+    .interactive-highlight:hover::after {
+        opacity: 1;
+    }
+}
+/* Show Number on Tap (Mobile) */
+.interactive-highlight:focus::after,
+.interactive-highlight:active::after {
+    opacity: 1;
+}
+/* Responsive container to center content */
+.container {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+}
+
+/* Value box styling */
+.value-box {
+    background-color: var(--background-color);
+    border-left: 5px solid var(--secondary-color);
+    border-right: 5px solid var(--secondary-color);
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    color: var(--text-color);
+    width: 100%;
+    max-width: 800px;
+    box-sizing: border-box;
+    word-wrap: break-word;
+}
+
+/* Heading inside the value box */
+.value-box h3 {
+    margin: 0;
+    font-size: 1.4rem;
+    color: var(--primary-color);
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+/* Responsive tweaks for smaller screens */
+@media (max-width: 768px) {
+    .value-box {
+        padding: 1rem;
+    }
+
+    .value-box h3 {
+        font-size: 1.2rem;
+    }
+}
+
+/* Flip Cards - Client Needs analysis*/
+/* Mobile-First Grid (Default: 1 Column) */
+/*Code generated and refined using AI (ChatGPT)*/
+
+/* === GLOBAL RESET === */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+.flip-card-container {
+    display: grid;
+    grid-template-columns: 1fr; /* Mobile: Single column */
+    gap: 20px;
+    padding: 20px;
+}
+
+/* 3 columns on larger screens */
+@media (min-width: 768px) {
+    .flip-card-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/*Flip Card Base Styles */
+.flip-card {
+    width: 100%;
+    height: auto; /* Let content define the height */
+    aspect-ratio: 15 / 14; /* Optional: keep card shape */
+    perspective: 1000px; /* Adds depth to make the flip look 3D */
+    cursor: pointer; /* Adds indication of interactivity */
+    outline: none; /* Removes default focus outline */
+}
+/* Flip Card Inner - the rotating part of the card */
+.flip-card-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d; /* creates a 3D space */
+    transition: transform 0.5s ease-in-out;
+}
+/* Front & Back Common Styles */
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    inset: 0; /* ⬅️ Shortcut for top: 0; bottom: 0; etc. */
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 1rem;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    overflow-wrap: break-word; /* ✅ Prevent text from breaking out */
+}
+
+/* set the colour for the front */
+.flip-card-front {
+    background: var(--primary-color);
+    color: white;
+}
+/* set the colour for the back */
+.flip-card-back {
+    background: var(--secondary-color);
+    color: white;
+    transform: rotateY(180deg);
+}
+
+/* Flip Animation (Desktop Hover) */
+@media (hover: hover) {
+    .flip-card:hover .flip-card-inner {
+        transform: rotateY(180deg);
+    }
+}
+/* Mobile-Friendly Flip (Focus & Tap) */
+.flip-card:focus .flip-card-inner,
+.flip-card:active .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.interview {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    color: var(--text-color);
+    width: 100%;
+    max-width: 800px;
+    box-sizing: border-box;
+    word-wrap: break-word;
+}
+
+/*Bullet points*/
+/*Code generated and refined using AI (ChatGPT)*/
+.interview ul {
+    list-style: none; /* remove default bullets */
+    padding-left: 0; /* reset if needed */
+}
+
+.interview ul li {
+    position: relative;
+    padding-left: 2em; /* space for emoji */
+}
+
+.interview ul li::before {
+    content: "🥕";
+    position: absolute;
+    left: 0;
+    top: 0.1em;
+    font-size: 1.5em;
+    line-height: 1;
+}
+/* using a colour variable but changing the opacity/transparency */
+.response {
+    border-left: 2px solid var(--secondary-color);
+    font-style: italic;
+    background-color: color-mix(
+        in srgb,
+        var(--secondary-color) 10%,
+        transparent
+    ); /* color
+variable transparency */
+}
+
+/* INTERACTIVE HIGHLIGHTING - USER STORIES*/
+/*Code generated and refined using AI (ChatGPT)*/
+/* Base Highlight Style */
+.interactive-highlight-stories {
+    position: relative; /* Allows for positioning of extra elements (e.g.,
+tooltip numbers) */
+    background-color: rgba(
+        255,
+        215,
+        0,
+        0.3
+    ); /* Light yellow highlight with 30% transparency */
+    cursor: pointer; /* Changes cursor to indicate interactivity */
+    padding: 2px 5px; /* Adds small space inside the highlight for better readability */
+    border-radius: 5px; /* Rounds the corners slightly for a softer look */
+    transition: background 0.3s ease; /* Smooth transition effect when background changes */
+}
+
+/* Tooltip Styling for Highlighted Text */
+/*Code generated and refined using AI (ChatGPT)*/
+.interactive-highlight-stories::after {
+    content: attr(data-userstory);
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -100%);
+    background: var(--accent-color);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: bold;
+    max-width: 90vw;
+    min-width: 200px;
+    padding: 0.75em 1em;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 10;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    display: block;
+}
+
+/* Show Number on Hover (Desktop) */
+@media (hover: hover) {
+    .interactive-highlight-stories:hover::after {
+        opacity: 1;
+    }
+}
+/* Show Number on Tap (Mobile) */
+.interactive-highligh-stories:focus::after,
+.interactive-highlight-stories:active::after {
+    opacity: 1;
+}
+/* Responsive container to center content */
+.container {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+}
+
+/* Value box styling */
+/*Code generated and refined using AI (ChatGPT)*/
+.user-story-box {
+    background-color: var(--background-color);
+    border-left: 5px solid var(--secondary-color);
+    border-right: 5px solid var(--secondary-color);
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    color: var(--text-color);
+    width: 100%;
+    max-width: 800px;
+    box-sizing: border-box;
+    word-wrap: break-word;
+}
+
+/* Heading inside the value box */
+.user-story-box h3 {
+    margin: 0;
+    font-size: 1.4rem;
+    color: var(--primary-color);
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+/* Responsive tweaks for smaller screens */
+@media (max-width: 768px) {
+    .user-story-box {
+        padding: 1rem;
+    }
+
+    .user-story-box h3 {
+        font-size: 1.2rem;
+    }
+}
+
+/* =======================
+   Navbar Styles
+   ======================= */
+/*Code generated and refined using AI (ChatGPT)*/
+
+/* Base navbar styling */
+.navbar {
+    background-color: var(--primary-color);
+    color: white;
+    padding: var(--space-3);
+    position: relative;
+}
+
+/* Navigation menu list */
+.navbar .menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: none; /* Hidden by default on small screens */
+    flex-direction: column; /* Stack vertically on mobile */
+    gap: var(--space-2); /* Space between menu items */
+}
+
+/* Menu links */
+.navbar .menu a {
+    color: white;
+    text-decoration: none;
+    padding: var(--space-2) var(--space-3);
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.navbar .menu a:hover,
+.navbar .menu a:focus {
+    background-color: var(--secondary-color);
+    outline: none;
+}
+
+/* Hamburger menu button */
+.menu-toggle {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: block; /* Show on mobile */
+}
+
+/* When menu is active (you will toggle a class in JS) */
+.navbar .menu.active {
+    display: flex;
+}
+
+/* Desktop styles */
+@media (min-width: 768px) {
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menu-toggle {
+        display: none; /* Hide hamburger on desktop */
+    }
+
+    .navbar .menu {
+        display: flex !important; /* Always show menu on desktop */
+        flex-direction: row; /* Horizontal on desktop */
+        align-items: center;
+    }
+}
+
+/*STYLING FOR ACCESSIBILITY REQUIREMENTS PAGE*/
+
+.criteria {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    color: var(--text-color);
+    width: 100%;
+    max-width: 800px;
+    box-sizing: border-box;
+    word-wrap: break-word;
+}
+
+/* using a colour variable but changing the opacity/transparency */
+.criteria_rationale {
+    border-left: 2px solid var(--secondary-color);
+    font-style: italic;
+    background-color: color-mix(
+        in srgb,
+        var(--secondary-color) 10%,
+        transparent
+    ); /* color
+variable transparency */
+}
+
+/*GenAI Acknowledgement Page*/
+.ai_log {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    color: var(--text-color);
+    width: 100%;
+    max-width: 800px;
+    box-sizing: border-box;
+    word-wrap: break-word;
+}
+
+/*Ethics AnalysisPage*/
+.ethics_tension {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    color: var(--text-color);
+    width: 100%;
+    max-width: 800px;
+    box-sizing: border-box;
+    word-wrap: break-word;
+}
+
+.ethics_solution {
+    background-color: var(--background-color);
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    color: var(--text-color);
+    width: 100%;
+    max-width: 800px;
+    box-sizing: border-box;
+    word-wrap: break-word;
+}

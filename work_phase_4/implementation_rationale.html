@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <!-- CSS Linking -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/layout.css" />
+        <link rel="stylesheet" href="css/components.css" />
+        <link rel="stylesheet" href="css/page_css/index.css" />
+        <link rel="stylesheet" href="css/component_skeletons/button.css" />
+        <link rel="stylesheet" href="css/component_skeletons/footer.css" />
+        <link rel="stylesheet" href="css/page_css/rationale.css" />
+        <link
+            rel="icon"
+            type="image/x-icon"
+            href="assets/favicon_io/favicon.ico"
+        />
+
+        <title>Implementation Rationale</title>
+    </head>
+    <body>
+        <!-- MOBILE NAVIGATION -->
+        <nav id="nav-mobile" aria-label="Main Navigation">
+            <!-- Hamburger button -->
+            <button
+                id="menu-toggle"
+                aria-controls="mobile-menu"
+                aria-expanded="false"
+                aria-label="Open main menu"
+                class="menu-toggle"
+            >
+                <span aria-hidden="true" class="menu-icon"></span>
+            </button>
+
+            <!-- Overlay for background dim -->
+            <div id="menu-overlay" class="menu-overlay"></div>
+
+            <!-- Slide-out side menu -->
+            <div id="mobile-menu" class="mobile-menu">
+                <ul>
+                    <li>
+                        <a href="index.html">🏠 Home</a>
+                    </li>
+                    <li>
+                        <button
+                            class="submenu-toggle"
+                            aria-expanded="false"
+                            aria-controls="community-submenu"
+                        >
+                            🫂 Community ▾
+                        </button>
+                        <ul id="community-submenu" class="submenu">
+                            <li>
+                                <a href="community_home.html">📷 Creators</a>
+                            </li>
+                            <li><a href="connect_messages.html">💬 Chat</a></li>
+                            <li><a href="resources.html">🪴 Grow</a></li>
+                            <li><a href="events.html">🎫 Events</a></li>
+                            <li><a href="forum.html">📜 Forum</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="portfoliohome.html">🧙‍♂️ Portfolio</a></li>
+                    <li><a href="newshome.html">📰 News</a></li>
+                    <li><a href="about_us.html">✨ About Us</a></li>
+                    <li>
+                        <a
+                            href="implementation_rationale.html"
+                            aria-current="page"
+                            >⚖️ Rationale</a
+                        >
+                    </li>
+                    <li><a href="genai_mt_acknowledgement.html">🤖 AI</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <nav id="nav-desktop" aria-label="Main Navigation">
+            <ul>
+                <li>
+                    <a href="index.html">CreatorLink</a>
+                </li>
+
+                <!-- CONNECT with dropdown -->
+                <li class="dropdown">
+                    <a href="community_home.html">Community ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="community_home.html">Creators</a></li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html">Grow</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="portfoliohome.html">Portfolio</a></li>
+                <li><a href="newshome.html">News</a></li>
+                <li><a href="about_us.html">About Us</a></li>
+                <li>
+                    <a href="implementation_rationale.html" aria-current="page"
+                        >Rationale</a
+                    >
+                </li>
+                <li><a href="genai_mt_acknowledgement.html">AI</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <div class="return-btn-container">
+                <button id="return-btn">← Back</button>
+            </div>
+            <div class="container">
+                <header>
+                    <h1>Implementation Rationale</h1>
+                </header>
+                <section class="info-section">
+                    <div>
+                        <h2>Alignment with client needs and values:</h2>
+
+                        <div class="need">
+                            <p>
+                                🎯The website must act as a central hub for a
+                                communtiy and promote community engagement
+                            </p>
+                            <div class="feature">
+                                <p>
+                                    Creator Link provides a central hub by
+                                    including many features that promote
+                                    community engagement such as a chat and a
+                                    forum function.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>
+                                🎯The website must empower, represent, and
+                                support the community
+                            </p>
+                            <div class="feature">
+                                <p>
+                                    Creator Link meets this need through
+                                    features such the resource directory, being
+                                    able to accurately represent yourself
+                                    through being able to write a bio on your
+                                    profile, and having a culturally safe
+                                    interface
+                                </p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>🎯Being non-profit</p>
+                            <div class="feature">
+                                <p>
+                                    Creator Link is free to use and has no
+                                    commercial activity
+                                </p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>
+                                🎯The website must be accessible, mobile
+                                friendly, and reflect the diverse needs of the
+                                community
+                            </p>
+                            <div class="feature">
+                                <p>
+                                    The website has a responsive design (PWA),
+                                    follows the WCAG 2.2 Level AA standards, and
+                                    has a minimal design to load fast and be low
+                                    bandwidth friendly
+                                </p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>🎯The website must be inclusive and ethical</p>
+                            <div class="feature">
+                                <p>
+                                    The website meets this need by being
+                                    accessibile, inclusive by providing a
+                                    culturally safe design (e.g., pictures have
+                                    people from diverse backgrounds), and does
+                                    not collect sensitive information from the
+                                    user
+                                </p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>
+                                🎯Represent and celebrate the identity of the
+                                community, and recognising and representing the
+                                diversity within the community
+                            </p>
+                            <div class="feature">
+                                <p>
+                                    This website allows for this by being able
+                                    to write a bio on your profile, having a
+                                    culturally safe interface (e.g., pictures
+                                    have people from diverse backgrounds), and
+                                    having it so users are able to contribute
+                                    and share (e.g., create and share their own
+                                    resources and events) from their own
+                                    background
+                                </p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>
+                                🎯Website must also cater to broader society,
+                                who can use the website to learn about the
+                                community and its contributions.
+                            </p>
+                            <div class="feature">
+                                <p>
+                                    The website addresses this by having
+                                    outlines of events, resources, and forums so
+                                    that the broader society can learn about the
+                                    community space
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="info-section">
+                    <h3>User need and values:</h3>
+                    <div>
+                        <div class="need">
+                            <p>
+                                🎯Users need to be able to engage with eachother
+                                to form a communtiy
+                            </p>
+                            <div class="feature">
+                                <p>
+                                    🎯This website meets this need by providing
+                                    various features to support this such as the
+                                    forum, chat, event directory, and resources
+                                    directory.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>
+                                🎯Users need to be able to view events to be
+                                able to meet likeminded creators and connect
+                                with the community
+                            </p>
+                            <div class="feature">
+                                <p>
+                                    🎯This is addressed via the events directory
+                                    feature
+                                </p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>
+                                🎯User need to be able to share free resources
+                                so they can grow and learn from eachother
+                            </p>
+                            <div class="feature">
+                                <p>
+                                    This is addressed via the resource directory
+                                    feature
+                                </p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>
+                                🎯Users need to be able to voice their own
+                                stories and experiences so they can accurately
+                                represent themselves and share/discuss their
+                                background
+                            </p>
+                            <div class="feature">
+                                <p>
+                                    This is addressed via the forum feature and
+                                    having a customisable profile feature
+                                </p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>
+                                🎯Users need a non-commercial space to feel safe
+                                and not feel used
+                            </p>
+                            <div class="feature">
+                                <p>This website has no commercial activity</p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>
+                                🎯Website needs to accessible for diverse users
+                                and assistive technology friendly
+                            </p>
+                            <div class="feature">
+                                <p>
+                                    The website has a responsive design (PWA),
+                                    follows the WCAG 2.2 Level AA standards, and
+                                    has a minimal design to load fast and be low
+                                    bandwidth friendly
+                                </p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>
+                                🎯Users need to be able to use the website on
+                                mobile
+                            </p>
+                            <div class="feature">
+                                <p>The website has a responsive design (PWA)</p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>
+                                🎯Users need a website that respects their
+                                privacy
+                            </p>
+                            <div class="feature">
+                                <p>
+                                    This website does not collect any sensitive
+                                    data, allows the user to post on the forum
+                                    under a different display name, and allows
+                                    the user to change their profile from public
+                                    to private
+                                </p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>
+                                🎯Users need to be able to safely express
+                                themselves
+                            </p>
+                            <div class="feature">
+                                <p>
+                                    Users can post anonomously on the forum,
+                                    website guildlines have been stated on the
+                                    "About Us" page, and the website has a
+                                    culturally safe design
+                                </p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>
+                                🎯Users need a wbesite that respects their data
+                            </p>
+                            <div class="feature">
+                                <p>
+                                    This website does not collect any sensitive
+                                    data
+                                </p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>
+                                🎯Users need to be able to respresent themselves
+                                accurately without stereotypes
+                            </p>
+                            <div class="feature">
+                                <p>
+                                    through being able to write a bio on your
+                                    profile, and having a culturally safe
+                                    interface (variety in imagery diversity,
+                                    different options provided to filter
+                                    options)
+                                </p>
+                            </div>
+                        </div>
+                        <div class="need">
+                            <p>
+                                🎯Users need to be able to represent themselves
+                                safely without stereotypes
+                            </p>
+                            <div class="feature">
+                                <p>
+                                    Users can post anonomously on the forum,
+                                    website guildlines have been stated on the
+                                    "About Us" page, and the website has a
+                                    culturally safe design. Furthermore, filters
+                                    have options but also a search function to
+                                    support diverse users/needs and the language
+                                    of the website is intentional in the way
+                                    that it does not put a label on the user
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="info-section">
+                    <h2>Imagery and tone:</h2>
+                    <p>
+                        Based on the client and user needs analysis, the website
+                        was designed to be welcoming, safe, and community
+                        focused. When you enter the website it aims to invoke
+                        community centered feelings through the use of the
+                        community statistics and testimonies, while also add a
+                        sense of fun and creativity with the emojis to encourage
+                        creators to create. Furthermore, the user is greeted
+                        with a diversity of people from different backgrounds
+                        within the main picture and the testimonies in order to
+                        foster inclusitivity and build rapport. This has been
+                        integrated throughout the website by focusing on
+                        highlighting the diversity of the community throught the
+                        creators depicted. The design was kept more minimal to
+                        create a low bandwidth friendly design which was
+                        important to the users in the early interviews.
+                    </p>
+                    <h2>Language and expression:</h2>
+                    <p>
+                        To foster a safe and supportive environment intentional
+                        language was used throughout the website. The focus was
+                        on using person first language, gender neutral pronouns
+                        when gender is not known, neurtal job titles, and only
+                        mentioning identity when needed. An example of this is
+                        the website welcome message which fosters user rapport
+                        and trust:
+                    </p>
+                    <p>
+                        'Create, share, communicate, and level up! Welcome to
+                        Creators Link where you can express both your art and
+                        who you are. All while in an amazing, supportive, and
+                        uplifting community. We want to get to know you and your
+                        art!'
+                    </p>
+                </section>
+
+                <section>
+                    <div class="criteria">
+                        <h2>Accessibility Criteria Implemented:</h2>
+                        <p class="criteria_name">
+                            Success Criteria: 1.1.1 Alternative Text for
+                            Non-text Content
+                        </p>
+                        <p class="criteria_rationale">
+                            This is key as it aligns with the need of the
+                            website needing to be accessible and inclusive for
+                            everyone (assistive technology friendly) . For
+                            example, users who struggle visually may need a text
+                            alternative read out loud for content of the website
+                            such as images and resources that users use to align
+                            with other needs (e.g. sharing of resources,
+                            expressing themselves through forums). This is
+                            necessary to work hand in hand with other needs to
+                            ensure all users feel included and are able to use
+                            the website.
+                        </p>
+
+                        <p class="criteria_name">
+                            Success Criteria: 1.3.2 Meaningful Sequence
+                        </p>
+                        <p class="criteria_rationale">
+                            This will be important as it ties in the needs of
+                            having logical sequences such as the directories
+                            where users can engage with each other. For example,
+                            through forums. This will help assistive technology
+                            to ensure the content is being portrayed logically
+                            (e.g., correct conversation history flow)
+                        </p>
+
+                        <p class="criteria_name">
+                            Success Criteria: 1.4.1 Avoid Color-only Cues
+                        </p>
+                        <p class="criteria_rationale">
+                            This is key for users who struggle visually (e.g.,
+                            color blindness) ro still be able to understand the
+                            website content. Following the needs of the client,
+                            the website may have many different buttons and
+                            status indicators. Thus, text labels and/or icons
+                            will be utilised along with colour for things such
+                            as showing required fields.
+                        </p>
+
+                        <p class="criteria_name">
+                            Success Criteria: 1.4.3 Perceivable Text Contrast
+                        </p>
+                        <p class="criteria_rationale">
+                            This criteria is relevant as it ensures readability
+                            of text for users who may struggle with reading
+                            faint text but also if the user is in a poorly lit
+                            or bright environment. This aligns with the needs of
+                            the client for the website to be accessible but also
+                            for the users to represent themselves accurately as
+                            accuracy may be introduced if some sections of text
+                            are more readable compared to others.
+                        </p>
+
+                        <p class="criteria_name">
+                            Success Criteria: 1.4.4 Resize Text without Loss
+                        </p>
+                        <p class="criteria_rationale">
+                            This criteria is relevant as it ensures readability
+                            of text for users who may struggle with visual
+                            impairments. This aligns with the needs of the
+                            client for the website to be accessible but also for
+                            the users to represent themselves accurately as
+                            accuracy may be introduced if some sections of text
+                            are more readable compared to others. Text will need
+                            to be scalable in case a user needs to increase the
+                            text size.
+                        </p>
+
+                        <p class="criteria_name">
+                            Success Criteria: 2.1.1 Keyboard Navigability
+                        </p>
+                        <p class="criteria_rationale">
+                            This is key as it aligns with the need of the
+                            website needing to be accessible and inclusive for
+                            everyone (assistive technology friendly). This will
+                            ensure the website can be used independently with a
+                            keyboard. This is necessary to work hand in hand
+                            with other needs such as the inclusion of forums for
+                            representation and engagement to ensure all users
+                            feel included and are able to use the website.
+                        </p>
+
+                        <p class="criteria_name">
+                            Success Criteria: 2.4.7 Focus Visible
+                        </p>
+                        <p class="criteria_rationale">
+                            This is key as it aligns with the need of the
+                            website needing to be accessible and inclusive for
+                            everyone (assistive technology friendly) . For
+                            example, users who rely on a keyboard to navigate
+                            the website. This is necessary to work hand in hand
+                            with other needs such as forums for community
+                            engagement to ensure all users feel included and are
+                            able to use the website. Addressing this criteria
+                            will ensure users can know where they are on the
+                            page.
+                        </p>
+
+                        <p class="criteria_name">
+                            Success Criteria: 3.1.5 Reading Level
+                        </p>
+                        <p class="criteria_rationale">
+                            This criteria is relevant as it meets the need of
+                            ensuring the website is inclusive and welcoming to
+                            everyone. This will allow users who come from lower
+                            literacy backgrounds and/or use English as their
+                            secondary language to still be able to engage with
+                            the website. This also meets the needs of users
+                            being able to represent themselves safely within a
+                            culturally appropriate design.
+                        </p>
+
+                        <p class="criteria_name">
+                            Success Criteria: 3.2.3 Consistent Navigation
+                        </p>
+                        <p class="criteria_rationale">
+                            This criteria is crucial for the UI/UX component. It
+                            ensures the website meets the needs of being
+                            accessible and user-friendly.
+                        </p>
+
+                        <p class="criteria_name">
+                            Success Criteria: 3.2.4 Consistent Identification
+                            (Layout & UI Behaviour)
+                        </p>
+                        <p class="criteria_rationale">
+                            This criteria is crucial for the UI/UX component. It
+                            ensures the website meets the needs of being
+                            accessible and user-friendly. It also meets the
+                            needs of the website to be easy to use for new users
+                            for both broader society and the community members.
+                        </p>
+
+                        <p class="criteria_name">
+                            Success Criteria: 3.3.1 Error Identification (&
+                            Suggestions)
+                        </p>
+                        <p class="criteria_rationale">
+                            This criteria is crucial for the UI/UX component. It
+                            ensures the website meets the needs of being
+                            accessible, user-friendly, and allows the user to
+                            successfully engage with the community. Meeting this
+                            criteria will give users clarity on correct
+                            completion of forums and community directories.
+                        </p>
+
+                        <p class="criteria_name">
+                            Success Criteria: 3.3.2 Labels (& Instructions)
+                        </p>
+                        <p class="criteria_rationale">
+                            This criteria is crucial for the UI/UX component. It
+                            ensures the website meets the needs of being
+                            accessible and user-friendly. Meeting this criteria
+                            will ensure users meet the need of feeling safe and
+                            empowered to engage as it will provide clarity for
+                            instructions. This will be important for meeting
+                            needs of community engagement through forums and
+                            community directories.
+                        </p>
+                    </div>
+                </section>
+
+                <section>
+                    <div class="criteria">
+                        <h2>Ethical Considerations Implemented</h2>
+                        <p class="criteria_name">Privacy and Data Protection</p>
+                        <p class="criteria_rationale">
+                            The website does not collect sensitive personal data
+                            from users. Users can post anonymously on forums or
+                            change profile visibility from public to private.
+                            This aligns with ACS principles of protecting users’
+                            rights and privacy, minimizing the risk of harm, and
+                            promoting public trust.
+                        </p>
+
+                        <p class="criteria_name">
+                            Accessibility and Inclusivity
+                        </p>
+                        <p class="criteria_rationale">
+                            Your site follows WCAG 2.2 Level AA standards and
+                            has a responsive design. It is usable by diverse
+                            users, including those relying on assistive
+                            technology. This demonstrates commitment to public
+                            interest, enhancing quality of life by making
+                            technology accessible to all.
+                        </p>
+
+                        <p class="criteria_name">
+                            Cultural Safety and Respect for Diversity
+                        </p>
+                        <p class="criteria_rationale">
+                            Interface and imagery include diverse communities.
+                            Filters and search features avoid stereotypes,
+                            allowing users to represent themselves
+                            authentically. This shows adherence to ACS values of
+                            respect, fairness, and social responsibility.
+                        </p>
+
+                        <p class="criteria_name">
+                            Non-commercial and Safe Community Space
+                        </p>
+                        <p class="criteria_rationale">
+                            There is no advertising or commercial pressure,
+                            creating a safe, unbiased environment. Users can
+                            express themselves safely without fear of
+                            exploitation. Supports the ACS principle of primacy
+                            of the public interest and avoidance of harm.
+                        </p>
+
+                        <p class="criteria_name">
+                            Honest Communication and Transparency
+                        </p>
+                        <p class="criteria_rationale">
+                            Clear website guidelines and messages set
+                            expectations for respectful conduct. Users are
+                            informed about their rights, privacy, and how to
+                            interact safely. Reflects ACS principles of honesty,
+                            integrity, and transparency.
+                        </p>
+
+                        <p class="criteria_name">
+                            Responsible Use of Technology
+                        </p>
+                        <p class="criteria_rationale">
+                            APIs and features are implemented carefully to
+                            enhance functionality without compromising ethics or
+                            security. Users’ data is only used as necessary, and
+                            features are designed with ethical considerations
+                            first. Aligns with ACS value of enhancing quality of
+                            life and professional integrity.
+                        </p>
+
+                        <p class="criteria_name">
+                            Accessibility Audit and Continuous Improvement
+                        </p>
+                        <p class="criteria_rationale">
+                            Conducting audits and iterating design shows
+                            commitment to ethical professional practice. Ensures
+                            technology continues to serve public interest
+                            responsibly.
+                        </p>
+                    </div>
+                </section>
+
+                <section class="info-section">
+                    <div>
+                        <h2>Variations from A3 Design Proposal:</h2>
+
+                        <div>
+                            <h3>Changes to:</h3>
+
+                            <div class="need">
+                                <p>Site map</p>
+                                <div class="feature">
+                                    <p>
+                                        Sitemap was structurally changed. Pages
+                                        that were community focused were grouped
+                                        together and formed subpages under a
+                                        Community Homepage. This included moving
+                                        the News, Forum, Resources, Events, and
+                                        Community directory under a parent page.
+                                        This was done to simplify the nav bar
+                                        and to improve user UX/UI as having that
+                                        many pages separately seemed
+                                        overwhelming and clunky.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="need">
+                                <p>Page layouts</p>
+                                <div class="feature">
+                                    <p>
+                                        Changes were made to the page layouts
+                                        from the wireframes that were proposed.
+                                        For the Portfolio page, different
+                                        content was added as upon designing the
+                                        page it was felt as if the page didnt
+                                        add anything to the uer's experience. It
+                                        was just a collection of their portfolio
+                                        images and a newsletter. Thus, it was
+                                        changed to incorporate new content such
+                                        as statistics and testimonials. This was
+                                        done as it builds a commmunity feeling
+                                        with the users and builds trust and
+                                        rapport.
+                                    </p>
+                                    <p>
+                                        Changes were made to the Events page.
+                                        The suggested events section was
+                                        replaces with a section that displays
+                                        events that the user has saved. This was
+                                        done as it added more worth to the user.
+                                        Additionally, a filter bar was added to
+                                        ensure quick searching.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="need">
+                                <p>Typography</p>
+                                <div class="feature">
+                                    <p>
+                                        Some page specific changes were made to
+                                        the font sizes due to scaling and
+                                        readability issues. Additionally, global
+                                        line height was changed from 1.5 to 1.8
+                                        to implement better readability
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="need">
+                                <p>Colour Palette</p>
+                                <div class="feature">
+                                    <p>
+                                        Changes were made to the accent colour.
+                                        This is because the original accent
+                                        colour of bright red promoted a sense a
+                                        urgency and danger to buttons and other
+                                        elements. Thus, this was changed to
+                                        green to promote a more calmer and
+                                        relaxing feeling which also suited the
+                                        overall aesthetic better as well.
+                                    </p>
+                                    <p>
+                                        An ivory colour was also added to the
+                                        color palette. This was because it was
+                                        noticed that I color was need to
+                                        distinguish elements such as cards from
+                                        the white background. Ivory was chosen
+                                        as it was not overbearing and was able
+                                        to be well integrated into the design
+                                        aesthetic.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="info-section">
+                    <h2>Challenges and Strategies:</h2>
+                    <div class="feature">
+                        <p>
+                            <strong>Starting:</strong> I found it very difficult
+                            to start the website. Even though I had wireframes
+                            of how the website would look, I found it very
+                            difficulty to vision and action that, even with the
+                            use of AI. I managed this by breaking down page
+                            design into components and slowly design one page at
+                            a time.
+                        </p>
+                    </div>
+                    <div class="feature">
+                        <p>
+                            <strong>
+                                Building consistency throughout the
+                                pages:</strong
+                            >
+                            With each page having a different focuses and
+                            features, it was hard to make the pages look
+                            consistent. Especially when using AI, it would often
+                            provide me with alterations of styles which I would
+                            have to adjust. I managed this by fully developing
+                            one page and then using a similar structure on the
+                            next page which was more helpful than building
+                            different pages bit by bit.
+                        </p>
+                    </div>
+                    <div class="feature">
+                        <p>
+                            <strong>Integration of APIs:</strong> this was
+                            difficult due to the different APIs and the
+                            different needs of each feature. It was hard for me
+                            to get some of them to work by myself and then also
+                            style it correctly. I managed this by working with
+                            AI to teach me how to customise an API to my exist
+                            javascript functions.
+                        </p>
+                    </div>
+                </section>
+
+                <section class="info-section">
+                    <h2>Accessibility Audit:</h2>
+                    <p>
+                        Here are screenshots from the desktop version of the
+                        website, demonstrating accessible design features and
+                        responsive layout (click to expand):
+                    </p>
+
+                    <div class="audit-gallery">
+                        <figure>
+                            <img
+                                src="assets/accessibility/ibm1.png"
+                                alt="Screenshot accessibility audit of homepage"
+                                data-full="assets/accessibility/ibm1.png"
+                            />
+                            <figcaption>
+                                Initial accessibility audit of homepage
+                            </figcaption>
+                        </figure>
+
+                        <figure>
+                            <img
+                                src="assets/accessibility/ibm2.png"
+                                alt="Screenshot homepage with fixed accessibility"
+                                data-full="assets/accessibility/ibm2.png"
+                            />
+                            <figcaption>
+                                Post adjustments of homepage
+                            </figcaption>
+                        </figure>
+
+                        <figure>
+                            <img
+                                src="assets/accessibility/ibm3.png"
+                                alt="Screenshot accessibility audit of community home page"
+                                data-full="assets/accessibility/ibm3.png"
+                            />
+                            <figcaption>
+                                Initial accessibility audit of community home
+                                page
+                            </figcaption>
+                        </figure>
+
+                        <figure>
+                            <img
+                                src="assets/accessibility/ibm4.png"
+                                alt="Screenshot community home page with fixed accessibility"
+                                data-full="assets/accessibility/ibm4.png"
+                            />
+                            <figcaption>
+                                Post adjustment of community home page
+                            </figcaption>
+                        </figure>
+
+                        <figure>
+                            <img
+                                src="assets/accessibility/ibm5.png"
+                                alt="Screenshot chat message page showing fixed accessibility"
+                                data-full="assets/accessibility/ibm5.png"
+                            />
+                            <figcaption>
+                                Post adjustment of chat messages page
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <!-- Lightbox overlay -->
+                    <div id="lightbox" class="lightbox">
+                        <button class="lightbox-close" aria-label="Close image">
+                            &times;
+                        </button>
+                        <img class="lightbox-img" alt="" />
+                        <figcaption class="lightbox-caption"></figcaption>
+                    </div>
+
+                    <p>
+                        One of the culprits of an inaccessible design were my
+                        button designs throughout the website on all pages. The
+                        buttons didnt have enough contrast to the background
+                        elements and thus failed the accessibility criteria.
+                        Therefore, I outlined the buttons with a darker color
+                        which resolved the issue. The other issue was the 'back'
+                        button at the top of the page which allows the user to
+                        go back to the previous page they were one. The code I
+                        wrote for this was not anchored to a landmark role, thus
+                        I resolved this but putting it into the main section.
+                        Otherwise, the website was accessible and functioning.
+                    </p>
+                </section>
+
+                <section class="info-section">
+                    <h2>GitHub Repository:</h2>
+                    <p>
+                        https://github.com/mackie-singh/devo7140_development.git
+                    </p>
+                </section>
+            </div>
+        </main>
+
+        <!-- Footer Section -->
+        <footer class="footer-banner">
+            <div class="footer-overlay"></div>
+            <div class="footer-content">
+                <p>&copy; 2025 Creator Link</p>
+
+                <nav aria-label="Footer Navigation">
+                    <ul class="footer-nav">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="community_home.html">Community</a></li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                        <li><a href="portfoliohome.html">Portfolio</a></li>
+                        <li><a href="newshome.html">News</a></li>
+                        <li><a href="about_us.html">About Us</a></li>
+                        <li>
+                            <a
+                                href="implementation_rationale.html"
+                                aria-current="page"
+                                >Rationale</a
+                            >
+                        </li>
+                        <li>
+                            <a href="genai_mt_acknowledgement.html">GenAI</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <p>
+                    We are committed to fostering an inclusive, ethical, and
+                    supportive community.
+                </p>
+                <p>
+                    <a
+                        href="about_us.html"
+                        aria-label="Learn more about Creator Link"
+                    >
+                        Learn more about Creator Link</a
+                    >.
+                </p>
+
+                <a
+                    href="#top"
+                    class="back-to-top"
+                    aria-label="Back to top of page"
+                    >↑ Back to Top</a
+                >
+            </div>
+        </footer>
+        <script src="js/rationale.js"></script>
+        <script src="js/returnpage.js"></script>
+        <script src="js/nav.js" defer></script>
+    </body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- CSS Linking -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/layout.css" />
+        <link rel="stylesheet" href="css/components.css" />
+        <link rel="stylesheet" href="css/page_css/behavioural_design.css" />
+        <link rel="stylesheet" href="css/component_skeletons/form.css" />
+
+        <link
+            rel="icon"
+            type="image/x-icon"
+            href="assets/favicon_io/favicon.ico"
+        />
+        <!-- New -->
+
+        <title>Behavioural Design</title>
+    </head>
+    <body>
+        <nav id="nav-mobile" aria label="Main Navigation">
+            <ul>
+                <li>
+                    <a href="index.html"><span class="icon">🏡</span></a>
+                </li>
+                <li>
+                    <a href="site_map.html"><span class="icon">🧭</span></a>
+                </li>
+                <li>
+                    <a href="style_guide.html" aria-current="page"
+                        ><span class="icon">🎨</span></a
+                    >
+                </li>
+                <li>
+                    <a href="ethical_response.html"
+                        ><span class="icon">⚖️</span></a
+                    >
+                </li>
+                <li>
+                    <a href="genai_mt_acknowledgement.html"
+                        ><span class="icon">🤖</span></a
+                    >
+                </li>
+            </ul>
+        </nav>
+        <nav id="nav-desktop" aria label="Main Navigation">
+            <ul>
+                <li>
+                    <a href="index.html">WP3 Home</a>
+                </li>
+                <li>
+                    <a href="site_map.html">Site Map</a>
+                </li>
+                <li>
+                    <a href="style_guide.html" aria-current="page"
+                        >Style Guide</a
+                    >
+                </li>
+                <li>
+                    <a href="ethical_response.html">Ethics Response</a>
+                </li>
+                <li>
+                    <a href="genai_mt_acknowledgement.html">GenAI</a>
+                </li>
+            </ul>
+        </nav>
+
+        <main>
+            <div class="container">
+                <h1>Behavioural Design</h1>
+
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="style_guide.html">Style Guide</a></li>
+                        <li>Behavioural Design</li>
+                    </ul>
+                </nav>
+
+                <nav class="page-nav" aria-label="Page Sections">
+                    <ul>
+                        <li><a href="#focus">Focus</a></li>
+                        <li><a href="#link-styles">Link Styles</a></li>
+                        <li><a href="#menus">Menus & Navigation</a></li>
+                        <li><a href="#cards">Card Components</a></li>
+                        <li><a href="#button-styles">Button Styles</a></li>
+                        <li><a href="#community-form-section">Form</a></li>
+                    </ul>
+                </nav>
+                <section class="style_component">
+                    <h2 id="focus">Focus</h2>
+                    <p>
+                        The focus of this section of the Style Guide is ensuring
+                        the user needs for usability and function are supported.
+                    </p>
+                    <p>
+                        I have divided this style guide into three sections
+                        based on Don Norman's Emotional Design Levels.
+                    </p>
+                </section>
+                <section class="style_component">
+                    <h2 id="link-styles">Link Styles</h2>
+                    <p>
+                        This section shows how link states (normal, hover
+                        visited) are styled for accessbility and clarity.
+                    </p>
+                    <img
+                        src="assets/style_guide/link-figma.png"
+                        alt="Style_guide_of_links"
+                        class="responsive-img"
+                    />
+                    <p>
+                        Annotation: the links were styled for ease of use. In
+                        the normal state that are easily identifiable as links
+                        due to the intentional underline. To also show that it
+                        has functionality, the hover states removes the
+                        underline. Additionally, the border around the link was
+                        create for a focus state. The design is easily
+                        recognisable and users will have familiarity from their
+                        general web knowledge.
+                    </p>
+                </section>
+                <section class="style_component">
+                    <h2 id="menus">Menus and Navigation</h2>
+                    <p>
+                        The navigations reflects the site's information
+                        architecture and supports usability through clear labels
+                        and grouping.
+                    </p>
+                    <img
+                        src="assets/style_guide/mobilemenu-figma.png"
+                        alt="style_guide_of_mobile_menu"
+                        class="responsive-img"
+                    />
+                    <p>
+                        Annotation: The menus were created to be simple to use.
+                        In the closed state the menu relies on an icon with alt
+                        text. The icon is easily recognisable as a menu icon. in
+                        its open state the menu expands to display all of the
+                        tabs. The words are simple and the icons are
+                        recognisable. An action state was implemented to show
+                        functionality.
+                    </p>
+                </section>
+                <section class="style_component">
+                    <h2 id="cards">Card Components</h2>
+                    <p>
+                        THis section includes visual mock-ups of card components
+                        used for summarising content or directing users to more
+                        detail.
+                    </p>
+                    <img
+                        src="assets/style_guide/card-figma.png"
+                        alt="Style_guide_of_cards"
+                        class="responsive-img"
+                    />
+                    <p>
+                        Annotate: This card design will be used in the portfolio
+                        section so creators can display their photos and art. It
+                        relies on a simple design and description. A simple
+                        design was chosen as there may be alot of work the
+                        creator wants to show off. Thus, having a more complex
+                        design might look overly crowed and messy.
+                    </p>
+                </section>
+                <section class="style_component">
+                    <h2 id="button-styles">Button Styles</h2>
+                    <section class="button-styles container">
+                        <!-- Primary Button -->
+                        <div class="button-card">
+                            <h3>Primary Button</h3>
+                            <button class="btn btn-primary">Join Now</button>
+                            <p class="explanation">
+                                The primary button uses a bold colour to attract
+                                attention and communicates a clear action. The
+                                hover and active states reinforce interactivity
+                                with colour and shadow feedback. Rounded corners
+                                and padding make it look clickable (affordance).
+                            </p>
+                        </div>
+
+                        <!-- Secondary Button -->
+                        <div class="button-card">
+                            <h3>Secondary Button</h3>
+                            <button class="btn btn-secondary">Read More</button>
+                            <p class="explanation">
+                                This secondary button provides a less prominent
+                                option. Visual feedback on hover and active
+                                states supports user confidence without
+                                competing with the primary CTA.
+                            </p>
+                        </div>
+
+                        <!-- Disabled Button -->
+                        <div class="button-card">
+                            <h3>Disabled Button</h3>
+                            <button class="btn btn-primary" disabled>
+                                Submit
+                            </button>
+                            <p class="explanation">
+                                Disabled buttons use lower contrast and muted
+                                colour to clearly communicate that they are
+                                inactive. This reduces user confusion and
+                                prevents unnecessary clicks.
+                            </p>
+                        </div>
+
+                        <!-- Call-to-Action Button -->
+                        <div class="button-card">
+                            <h3>Call to Action (CTA) Button</h3>
+                            <button class="btn btn-primary btn-cta">
+                                Sign Up Today
+                            </button>
+                            <p class="explanation">
+                                The CTA button uses a larger size and stronger
+                                shadow to stand out. It is meant to guide users
+                                toward key goals. Feedback is immediate on
+                                interaction, and the colour supports brand
+                                consistency.
+                            </p>
+                        </div>
+
+                        <!-- Icon-only Button -->
+                        <div class="button-card">
+                            <h3>Icon-only Button</h3>
+                            <button
+                                class="btn btn-icon"
+                                aria-label="Close viewer"
+                            >
+                                ❌
+                            </button>
+                            <p class="explanation">
+                                This button uses an icon only and includes an
+                                <code>aria-label</code> for accessibility. This
+                                ensures screen reader users understand its
+                                purpose. A border and hover scale effect
+                                indicate interactivity.
+                            </p>
+                        </div>
+                    </section>
+                </section>
+                <section class="style_component">
+                    <h2>Form</h2>
+                    <section id="community-form-section" class="container">
+                        <h2>Join Our Community</h2>
+
+                        <p>
+                            Fill out the form below to join the community. All
+                            fields marked with an asterisk (*) are required.
+                        </p>
+
+                        <form
+                            id="community-form"
+                            enctype="multipart/form-data"
+                            novalidate
+                        >
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required />
+
+                            <label for="email">Email Address *</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                required
+                            />
+
+                            <label for="message"
+                                >Why do you want to join?</label
+                            >
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                            ></textarea>
+
+                            <label for="photo">Upload a Profile Photo *</label>
+                            <input
+                                type="file"
+                                id="photo"
+                                name="photo"
+                                accept="image/*"
+                                required
+                            />
+
+                            <button type="submit" class="btn btn-primary">
+                                Join the Community
+                            </button>
+                        </form>
+
+                        <p
+                            id="form-feedback"
+                            aria-live="polite"
+                            class="form-feedback"
+                        ></p>
+                    </section>
+                </section>
+            </div>
+        </main>
+        <!-- Linking External JavaScript -->
+        <script type="module" src="js/behavioural_design.js"></script>
+    </body>
+</html>

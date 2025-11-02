@@ -1,0 +1,147 @@
+/* Layout */
+
+.container {
+    height: 100vh;
+    /* Full viewport height */
+    width: 80vw;
+    /* 80% of the viewport width */
+    margin: 0 auto;
+    /*centers the container horizontally*/
+}
+
+/* Larger screens (e.g., tablets or desktops) */
+@media (min-width: 768px) {
+    .container {
+        width: 60vw;
+        /* 60% of the viewport width */
+    }
+}
+
+/* CSS Variables to Define Colour Scheme */
+:root {
+    --primary-color: #2c3e50; /* Dark Blue */
+    --secondary-color: #3498db; /* Bright Blue */
+    --accent-color: #e74c3c; /* Red */
+    --text-color: #333; /* Dark Grey */
+    --background-color: #f5f5f5; /* Light Grey */
+}
+
+/* spacing */
+/*Code generated and refined using AI (ChatGPT)*/
+:root {
+    --space-0: 0rem;
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 1rem;
+    --space-4: 1.5rem;
+    --space-5: 2rem;
+}
+
+/* Margin - all sides */
+.m-0 {
+    margin: var(--space-0);
+}
+.m-1 {
+    margin: var(--space-1);
+}
+.m-2 {
+    margin: var(--space-2);
+}
+.m-3 {
+    margin: var(--space-3);
+}
+.m-4 {
+    margin: var(--space-4);
+}
+.m-5 {
+    margin: var(--space-5);
+}
+
+/* Padding - all sides */
+.p-0 {
+    padding: var(--space-0);
+}
+.p-1 {
+    padding: var(--space-1);
+}
+.p-2 {
+    padding: var(--space-2);
+}
+.p-3 {
+    padding: var(--space-3);
+}
+.p-4 {
+    padding: var(--space-4);
+}
+.p-5 {
+    padding: var(--space-5);
+}
+
+/* Margin - specific sides */
+.m-t-1 {
+    margin-top: var(--space-1);
+}
+.m-b-1 {
+    margin-bottom: var(--space-1);
+}
+.m-s-1 {
+    margin-inline-start: var(--space-1);
+}
+.m-e-1 {
+    margin-inline-end: var(--space-1);
+}
+.m-x-1 {
+    margin-inline-start: var(--space-1);
+    margin-inline-end: var(--space-1);
+}
+.m-y-1 {
+    margin-top: var(--space-1);
+    margin-bottom: var(--space-1);
+}
+
+/* Repeat for p-t-, p-b-, p-s-, p-e-, p-x-, p-y- */
+.p-t-1 {
+    padding-top: var(--space-1);
+}
+.p-b-1 {
+    padding-bottom: var(--space-1);
+}
+.p-s-1 {
+    padding-inline-start: var(--space-1);
+}
+.p-e-1 {
+    padding-inline-end: var(--space-1);
+}
+.p-x-1 {
+    padding-inline-start: var(--space-1);
+    padding-inline-end: var(--space-1);
+}
+.p-y-1 {
+    padding-top: var(--space-1);
+    padding-bottom: var(--space-1);
+}
+
+.p-x-0 {
+    padding-inline-start: var(--space-0);
+    padding-inline-end: var(--space-0);
+}
+.p-x-1 {
+    padding-inline-start: var(--space-1);
+    padding-inline-end: var(--space-1);
+}
+.p-x-2 {
+    padding-inline-start: var(--space-2);
+    padding-inline-end: var(--space-2);
+}
+.p-x-3 {
+    padding-inline-start: var(--space-3);
+    padding-inline-end: var(--space-3);
+}
+.p-x-4 {
+    padding-inline-start: var(--space-4);
+    padding-inline-end: var(--space-4);
+}
+.p-x-5 {
+    padding-inline-start: var(--space-5);
+    padding-inline-end: var(--space-5);
+}

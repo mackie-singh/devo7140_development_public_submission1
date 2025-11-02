@@ -1,0 +1,55 @@
+/* ========== Base Form Skeleton ========== */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 500px;
+    width: 100%;
+}
+
+form label {
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+    color: var(--text-color);
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="file"],
+form textarea {
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: #fff;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form input[type="file"]:focus,
+form textarea:focus {
+    outline: 2px solid var(--primary-color);
+    border-color: var(--primary-color);
+    background-color: #fdfdfd;
+}
+
+form button[type="submit"] {
+    align-self: flex-start;
+}
+
+.form-feedback {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+.form-feedback.success {
+    color: green;
+}
+
+.form-feedback.error {
+    color: red;
+}

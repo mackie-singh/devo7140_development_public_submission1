@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <!-- CSS Linking -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/layout.css" />
+        <link rel="stylesheet" href="css/components.css" />
+        <link rel="stylesheet" href="css/page_css/index.css" />
+        <link rel="stylesheet" href="css/component_skeletons/button.css" />
+        <link rel="stylesheet" href="css/component_skeletons/footer.css" />
+        <link rel="stylesheet" href="css/page_css/forum.css" />
+        <link
+            rel="icon"
+            type="image/x-icon"
+            href="assets/favicon_io/favicon.ico"
+        />
+
+        <title>Forum</title>
+    </head>
+    <body>
+        <!-- MOBILE NAVIGATION -->
+        <nav id="nav-mobile" aria-label="Main Navigation">
+            <!-- Hamburger button -->
+            <button
+                id="menu-toggle"
+                aria-controls="mobile-menu"
+                aria-expanded="false"
+                aria-label="Open main menu"
+                class="menu-toggle"
+            >
+                <span aria-hidden="true" class="menu-icon"></span>
+            </button>
+
+            <!-- Overlay for background dim -->
+            <div id="menu-overlay" class="menu-overlay"></div>
+
+            <!-- Slide-out side menu -->
+            <div id="mobile-menu" class="mobile-menu">
+                <ul>
+                    <li>
+                        <a href="index.html" >🏠 Home</a>
+                    </li>
+                    <li>
+                        <button
+                            class="submenu-toggle"
+                            aria-expanded="false"
+                            aria-controls="community-submenu"
+                        >
+                            🫂 Community ▾
+                        </button>
+                        <ul id="community-submenu" class="submenu">
+                            <li><a href="community_home.html">📷 Creators</a></li>
+                            <li><a href="connect_messages.html">💬 Chat</a></li>
+                            <li><a href="resources.html">🪴 Grow</a></li>
+                            <li><a href="events.html">🎫 Events</a></li>
+                            <li><a href="forum.html" aria-current="page">📜 Forum</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="portfoliohome.html">🧙‍♂️ Portfolio</a></li>
+                    <li><a href="newshome.html">📰 News</a></li>
+                    <li><a href="about_us.html">✨ About Us</a></li>
+                    <li>
+                        <a href="implementation_rationale.html">⚖️ Rationale</a>
+                    </li>
+                    <li><a href="genai_mt_acknowledgement.html">🤖 AI</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <nav id="nav-desktop" aria-label="Main Navigation">
+            <ul>
+                <li>
+                    <a href="index.html" >CreatorLink</a>
+                </li>
+
+                <!-- CONNECT with dropdown -->
+                <li class="dropdown">
+                    <a href="community_home.html">Community ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="community_home.html">Creators</a></li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html">Grow</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html" aria-current="page">Forum</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="portfoliohome.html">Portfolio</a></li>
+                <li><a href="newshome.html">News</a></li>
+                <li><a href="about_us.html">About Us</a></li>
+                <li><a href="implementation_rationale.html">Rationale</a></li>
+                <li><a href="genai_mt_acknowledgement.html">AI</a></li>
+            </ul>
+        </nav>
+
+        <main id="main-content" class="container">
+            <div class="return-btn-container">
+                <button id="return-btn">← Back</button>
+            </div>
+            <header class="forum-header">
+                <h1>Community Forum</h1>
+                <p>
+                    Share ideas, ask questions, and connect with fellow creators
+                    in meaningful conversations.
+                </p>
+
+                <!-- Filter + Search Bar -->
+                <div class="filter-bar" role="search">
+                    <div class="filter-items">
+                        <div class="filter-group">
+                            <label for="filter-category">Category:</label>
+                            <select
+                                id="filter-category"
+                                class="filter-dropdown"
+                                aria-label="Filter posts by category"
+                            >
+                                <option value="all">All Topics</option>
+                                <option value="general">General</option>
+                                <option value="art">Art</option>
+                                <option value="music">Music</option>
+                                <option value="writing">Writing</option>
+                                <option value="tech">Tech</option>
+                                <option value="business">Business</option>
+                                <option value="feedback">Feedback</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="sort-posts">Sort By:</label>
+                            <select
+                                id="sort-posts"
+                                class="filter-dropdown"
+                                aria-label="Sort posts"
+                            >
+                                <option value="recent">Most Recent</option>
+                                <option value="popular">Most Popular</option>
+                                <option value="commented">
+                                    Most Commented
+                                </option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="search-posts">Search</label>
+                            <input
+                                type="search"
+                                id="search-posts"
+                                placeholder="Search posts..."
+                                class="search-input"
+                                aria-label="Search forum posts"
+                            />
+                        </div>
+                    </div>
+                    <button
+                        id="createPostBtn"
+                        class="create-post-btn"
+                        aria-label="Create a new post"
+                    >
+                        ➕ Create Post
+                    </button>
+                </div>
+            </header>
+
+            <!-- MY POSTS SECTION -->
+            <section class="forum-section" aria-labelledby="my-posts-heading">
+                <h2 id="my-posts-heading" class="section-title">📝 My Posts</h2>
+                <p class="section-description">
+                    Posts you've created and shared with the community
+                </p>
+                <div
+                    id="my-posts-container"
+                    class="posts-container"
+                    role="list"
+                    aria-label="Your posts"
+                >
+                    <!-- User's posts will be loaded here dynamically -->
+                </div>
+            </section>
+
+            <!-- ALL POSTS SECTION -->
+            <section class="forum-section" aria-labelledby="all-posts-heading">
+                <h2 id="all-posts-heading" class="section-title">
+                    💬 Community Discussions
+                </h2>
+                <p class="section-description">
+                    Browse and engage with posts from the community
+                </p>
+                <div
+                    id="posts-container"
+                    class="posts-container"
+                    role="list"
+                    aria-label="Community posts"
+                >
+                    <!-- Community posts will be loaded here dynamically -->
+                </div>
+            </section>
+
+            <!-- CREATE POST MODAL -->
+            <div
+                id="createPostModal"
+                class="modal"
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby="create-post-title"
+            >
+                <div class="modal-content">
+                    <button
+                        class="close-btn"
+                        aria-label="Close create post dialog"
+                    >
+                        &times;
+                    </button>
+                    <h2 id="create-post-title">Create a New Post</h2>
+                    <form id="createPostForm">
+                        <label for="postTitle"
+                            >Post Title
+                            <span aria-label="required">*</span></label
+                        >
+                        <input
+                            type="text"
+                            id="postTitle"
+                            name="postTitle"
+                            required
+                            placeholder="What's on your mind?"
+                            aria-required="true"
+                        />
+
+                        <label for="postContent"
+                            >Post Content
+                            <span aria-label="required">*</span></label
+                        >
+                        <textarea
+                            id="postContent"
+                            name="postContent"
+                            rows="6"
+                            required
+                            placeholder="Share your thoughts, questions, or ideas..."
+                            aria-required="true"
+                        ></textarea>
+
+                        <label for="postCategory"
+                            >Category
+                            <span aria-label="required">*</span></label
+                        >
+                        <select
+                            id="postCategory"
+                            name="postCategory"
+                            required
+                            aria-required="true"
+                        >
+                            <option value="general">General Discussion</option>
+                            <option value="art">Art & Design</option>
+                            <option value="music">Music & Audio</option>
+                            <option value="writing">
+                                Writing & Literature
+                            </option>
+                            <option value="tech">Tech & Tools</option>
+                            <option value="business">
+                                Business & Marketing
+                            </option>
+                            <option value="feedback">
+                                Feedback & Critique
+                            </option>
+                        </select>
+
+                        <label for="postAuthor"
+                            >Your Name
+                            <span aria-label="required">*</span></label
+                        >
+                        <input
+                            type="text"
+                            id="postAuthor"
+                            name="postAuthor"
+                            required
+                            placeholder="Display name"
+                            aria-required="true"
+                        />
+
+                        <button type="submit" class="btn submit-btn">
+                            Publish Post
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- VIEW POST MODAL -->
+            <div
+                id="viewPostModal"
+                class="modal"
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby="view-post-title"
+            >
+                <div class="modal-content modal-large">
+                    <button
+                        class="close-btn"
+                        aria-label="Close post detail dialog"
+                    >
+                        &times;
+                    </button>
+                    <div id="postDetailContainer" role="article">
+                        <!-- Post details will be loaded here -->
+                    </div>
+
+                    <section
+                        class="comments-section"
+                        aria-labelledby="comments-heading"
+                    >
+                        <h3 id="comments-heading">Comments</h3>
+                        <div
+                            id="commentsContainer"
+                            role="list"
+                            aria-label="Post comments"
+                        >
+                            <!-- Comments will be loaded here -->
+                        </div>
+
+                        <form
+                            id="addCommentForm"
+                            class="comment-form"
+                            aria-label="Add a comment"
+                        >
+                            <label for="commentAuthor"
+                                >Your Name
+                                <span aria-label="required">*</span></label
+                            >
+                            <input
+                                type="text"
+                                id="commentAuthor"
+                                required
+                                placeholder="Your name"
+                                aria-required="true"
+                            />
+
+                            <label for="commentContent"
+                                >Add a Comment
+                                <span aria-label="required">*</span></label
+                            >
+                            <textarea
+                                id="commentContent"
+                                rows="3"
+                                required
+                                placeholder="Share your thoughts..."
+                                aria-required="true"
+                            ></textarea>
+
+                            <button type="submit" class="btn submit-btn">
+                                Post Comment
+                            </button>
+                        </form>
+                    </section>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer Section -->
+        <footer class="footer-banner">
+            <div class="footer-overlay"></div>
+            <div class="footer-content">
+                <p>&copy; 2025 Creator Link</p>
+
+                <nav aria-label="Footer Navigation">
+                    <ul class="footer-nav">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="community_home.html">Community</a></li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html" aria-current="page">Forum</a></li>
+                        <li><a href="portfoliohome.html">Portfolio</a></li>
+                        <li><a href="newshome.html">News</a></li>
+                        <li><a href="about_us.html">About Us</a></li>
+                        <li><a href="implementation_rationale.html">Rationale</a></li>
+                        <li><a href="genai_mt_acknowledgement.html">GenAI</a></li>
+                    </ul>
+                </nav>
+
+                <p>
+                    We are committed to fostering an inclusive, ethical, and
+                    supportive community.
+                </p>
+                <p>
+                    <a
+                        href="about_us.html"
+                        aria-label="Learn more about Creator Link"
+                    >
+                        Learn more about Creator Link</a
+                    >.
+                </p>
+
+                <a
+                    href="#top"
+                    class="back-to-top"
+                    aria-label="Back to top of page"
+                    >↑ Back to Top</a
+                >
+            </div>
+        </footer>
+
+        <script type="module" src="js/forum.js"></script>
+        <script src="js/returnpage.js"></script>
+        <script src="js/nav.js" defer></script>
+    </body>
+</html>

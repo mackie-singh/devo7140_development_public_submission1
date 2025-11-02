@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <!-- CSS Linking -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/layout.css" />
+        <link rel="stylesheet" href="css/components.css" />
+        <link rel="stylesheet" href="css/page_css/resource.css" />
+        <link rel="stylesheet" href="css/component_skeletons/button.css" />
+        <link rel="stylesheet" href="css/component_skeletons/footer.css" />
+
+        <link
+            rel="icon"
+            type="image/x-icon"
+            href="assets/favicon_io/favicon.ico"
+        />
+
+        <title>Grow Resources</title>
+    </head>
+    <body>
+        <!-- MOBILE NAVIGATION -->
+        <nav id="nav-mobile" aria-label="Main Navigation">
+            <!-- Hamburger button -->
+            <button
+                id="menu-toggle"
+                aria-controls="mobile-menu"
+                aria-expanded="false"
+                aria-label="Open main menu"
+                class="menu-toggle"
+            >
+                <span aria-hidden="true" class="menu-icon"></span>
+            </button>
+
+            <!-- Overlay for background dim -->
+            <div id="menu-overlay" class="menu-overlay"></div>
+
+            <!-- Slide-out side menu -->
+            <div id="mobile-menu" class="mobile-menu">
+                <ul>
+                    <li>
+                        <a href="index.html" >🏠 Home</a>
+                    </li>
+                    <li>
+                        <button
+                            class="submenu-toggle"
+                            aria-expanded="false"
+                            aria-controls="community-submenu"
+                        >
+                            🫂 Community ▾
+                        </button>
+                        <ul id="community-submenu" class="submenu">
+                            <li><a href="community_home.html">📷 Creators</a></li>
+                            <li><a href="connect_messages.html">💬 Chat</a></li>
+                            <li><a href="resources.html" aria-current="page">🪴 Grow</a></li>
+                            <li><a href="events.html">🎫 Events</a></li>
+                            <li><a href="forum.html">📜 Forum</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="portfoliohome.html">🧙‍♂️ Portfolio</a></li>
+                    <li><a href="newshome.html">📰 News</a></li>
+                    <li><a href="about_us.html">✨ About Us</a></li>
+                    <li>
+                        <a href="implementation_rationale.html">⚖️ Rationale</a>
+                    </li>
+                    <li><a href="genai_mt_acknowledgement.html">🤖 AI</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <nav id="nav-desktop" aria-label="Main Navigation">
+            <ul>
+                <li>
+                    <a href="index.html" >CreatorLink</a>
+                </li>
+
+                <!-- CONNECT with dropdown -->
+                <li class="dropdown">
+                    <a href="community_home.html">Community ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="community_home.html">Creators</a></li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html" aria-current="page">Grow</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="portfoliohome.html">Portfolio</a></li>
+                <li><a href="newshome.html">News</a></li>
+                <li><a href="about_us.html">About Us</a></li>
+                <li><a href="implementation_rationale.html">Rationale</a></li>
+                <li><a href="genai_mt_acknowledgement.html">AI</a></li>
+            </ul>
+        </nav>
+
+        <main class="container">
+            <div class="return-btn-container">
+                <button id="return-btn">← Back</button>
+            </div>
+            <header class="resource-header">
+                <h1>Creator Resource Directory</h1>
+                <p>
+                    Explore tools, guides, and community-shared knowledge to
+                    grow your craft — or publish your own resources.
+                </p>
+
+                <!-- Filter + Search Bar -->
+                <div class="filter-bar">
+                    <div class="filter-items">
+                        <div class="filter-group">
+                            <label for="filter-category">Category:</label>
+                            <select
+                                id="filter-category"
+                                class="filter-dropdown"
+                            >
+                                <option value="all">All</option>
+                                <option value="art">Art</option>
+                                <option value="music">Music</option>
+                                <option value="writing">Writing</option>
+                                <option value="marketing">Marketing</option>
+                                <option value="funding">Funding</option>
+                                <option value="business">Business</option>
+                                <option value="education">Education</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="filter-type">Type:</label>
+                            <select id="filter-type" class="filter-dropdown">
+                                <option value="all">All</option>
+                                <option value="article">Article</option>
+                                <option value="video">Video</option>
+                                <option value="course">Course</option>
+                                <option value="template">Template</option>
+                                <option value="guide">Guide</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="filter-level">Level:</label>
+                            <select id="filter-level" class="filter-dropdown">
+                                <option value="all">All</option>
+                                <option value="beginner">Beginner</option>
+                                <option value="intermediate">
+                                    Intermediate
+                                </option>
+                                <option value="advanced">Advanced</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="search-bar">Search</label>
+                            <input
+                                type="text"
+                                id="search-bar"
+                                placeholder="Search resources..."
+                                class="search-input"
+                            />
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- EXPLORE RESOURCES SECTION -->
+            <section class="resource-section">
+                <h2 class="section-title">🌍 Explore Resources</h2>
+                <p class="section-description">
+                    Discover resources shared by other creators in the community
+                </p>
+                <div id="explore-grid" class="resource-grid">
+                    <!-- Explore resources will be loaded here -->
+                </div>
+            </section>
+
+            <!-- MY RESOURCES SECTION -->
+            <section class="resource-section">
+                <h2 class="section-title">📝 My Resources</h2>
+                <p class="section-description">
+                    Resources you've published to the community
+                </p>
+                <div id="my-resources-grid" class="resource-grid">
+                    <!-- User's own resources from API will be loaded here -->
+                </div>
+                <button id="addResourceBtn" class="add-resource-btn">
+                    ➕ Add Resource
+                </button>
+            </section>
+
+            <!-- SAVED RESOURCES SECTION -->
+            <section class="resource-section">
+                <h2 class="section-title">💾 Saved Resources</h2>
+                <p class="section-description">
+                    Resources you've bookmarked for later
+                </p>
+                <div id="saved-grid" class="resource-grid">
+                    <!-- Saved resources will be loaded here -->
+                </div>
+            </section>
+
+            <!-- Modal for adding a resource -->
+            <div id="addResourceModal" class="modal">
+                <div class="modal-content">
+                    <span class="close-btn">&times;</span>
+                    <h2>Add a New Resource</h2>
+                    <form id="addResourceForm">
+                        <label for="resourceTitle">Title</label>
+                        <input
+                            type="text"
+                            id="resourceTitle"
+                            name="resourceTitle"
+                            required
+                        />
+
+                        <label for="resourceDescription">Description</label>
+                        <textarea
+                            id="resourceDescription"
+                            name="resourceDescription"
+                            rows="3"
+                            required
+                        ></textarea>
+
+                        <label for="resourceCategory">Category</label>
+                        <select
+                            id="resourceCategory"
+                            name="resourceCategory"
+                            required
+                        >
+                            <option value="art">Art</option>
+                            <option value="music">Music</option>
+                            <option value="writing">Writing</option>
+                            <option value="marketing">Marketing</option>
+                            <option value="funding">Funding</option>
+                            <option value="business">Business</option>
+                            <option value="education">Education</option>
+                        </select>
+
+                        <label for="resourceType">Type</label>
+                        <select id="resourceType" name="resourceType" required>
+                            <option value="article">Article</option>
+                            <option value="video">Video</option>
+                            <option value="course">Course</option>
+                            <option value="template">Template</option>
+                            <option value="guide">Guide</option>
+                        </select>
+
+                        <label for="resourceLevel">Level</label>
+                        <select
+                            id="resourceLevel"
+                            name="resourceLevel"
+                            required
+                        >
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                            <option value="all">All Levels</option>
+                        </select>
+
+                        <button type="submit" class="btn submit-btn">
+                            Publish
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer Section -->
+        <footer class="footer-banner">
+            <div class="footer-overlay"></div>
+            <div class="footer-content">
+                <p>&copy; 2025 Creator Link</p>
+
+                <nav aria-label="Footer Navigation">
+                    <ul class="footer-nav">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="community_home.html">Community</a></li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html" aria-current="page">Resources</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                        <li><a href="portfoliohome.html">Portfolio</a></li>
+                        <li><a href="newshome.html">News</a></li>
+                        <li><a href="about_us.html">About Us</a></li>
+                        <li><a href="implementation_rationale.html">Rationale</a></li>
+                        <li><a href="genai_mt_acknowledgement.html">GenAI</a></li>
+                    </ul>
+                </nav>
+
+                <p>
+                    We are committed to fostering an inclusive, ethical, and
+                    supportive community.
+                </p>
+                <p>
+                    <a
+                        href="about_us.html"
+                        aria-label="Learn more about Creator Link"
+                    >
+                        Learn more about Creator Link</a
+                    >.
+                </p>
+
+                <a
+                    href="#top"
+                    class="back-to-top"
+                    aria-label="Back to top of page"
+                    >↑ Back to Top</a
+                >
+            </div>
+        </footer>
+
+        <!-- Updated script tag to use ES6 modules -->
+        <script src="js/returnpage.js"></script>
+        <script type="module" src="js/resource.js"></script>
+        <script src="js/nav.js" defer></script>
+    </body>
+</html>

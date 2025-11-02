@@ -1,0 +1,7 @@
+/* Desktop layout for style guide cards */
+@media (min-width: 768px) {
+    .card {
+        width: calc(33.33% - 14px); /* Adjust for spacing */
+        margin-bottom: 20px;
+    }
+}

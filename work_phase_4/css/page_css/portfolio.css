@@ -1,0 +1,211 @@
+/* ===== PAGE HEADER ===== */
+.portfolio-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.portfolio-header h1 {
+    margin-bottom: 0.5rem;
+}
+.portfolio-header p {
+    color: var(--text-color);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* ===== CARDS ===== */
+.card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    background-color: var(--third-color);
+}
+
+/* ===== PROFILE OVERVIEW ===== */
+.profile-overview {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 1.5rem;
+}
+.profile-photo {
+    text-align: center;
+    display: flex;
+    flex-direction: column; /* stack children vertically */
+    align-items: center; /* center them horizontally */
+    gap: 0.5rem; /* space between image and button */
+}
+.profile-photo img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.profile-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.profile-info input,
+.profile-info textarea {
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+/* ===== ACCOUNT DETAILS ===== */
+.account-details h2,
+.creative-identity h2,
+.portfolio-gallery h2,
+.social-links h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+.form-grid label {
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+    color: var(--text-color);
+    font-size: 0.9rem;
+}
+.form-grid input,
+.form-grid select {
+    margin-top: 0.3rem;
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* ===== CREATIVE IDENTITY ===== */
+.creative-identity input {
+    width: 100%;
+    margin-bottom: 1rem;
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+.interest-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+.interest-chip {
+    background: var(--primary-color);
+    color: white;
+    border-radius: 20px;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+.interest-chip span {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* ===== GALLERY ===== */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+.gallery-item {
+    position: relative;
+}
+.gallery-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.gallery-item-wrapper {
+    position: relative;
+}
+
+.gallery-item {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+/* ===== SOCIAL LINKS ===== */
+.social-links input {
+    width: 100%;
+    margin-bottom: 0.8rem;
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/*Button stylings*/
+.info-save-btn,
+.upload-btn,#portfolioUploadBtn,
+.small-btn {
+    display: inline-block; /* change from block to inline-block */
+    margin: 1rem 0 0 0; /* top margin only, removes horizontal centering */
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: underline;
+    border: 2px solid #206ab9; /* adds visual contrast */
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.info-save-btn:hover,
+.upload-btn:hover,
+.small-btn:hover {
+    background-color: var(--accent-color);
+    text-decoration: none;
+    
+}
+
+.info-save-btn:focus,
+.upload-btn:focus,
+.small-btn:focus {
+    outline: 3px solid var(--accent-color); /* color of the outline */
+    outline-offset: 2px; /* space between button and outline */
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .profile-overview {
+        flex-direction: column;
+        align-items: center;
+    }
+    .profile-photo img {
+        width: 100px;
+        height: 100px;
+    }
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+    
+}

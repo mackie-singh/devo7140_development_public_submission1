@@ -1,0 +1,60 @@
+@import url("../component_skeletons/gallery.css");
+@import url("../component_skeletons/viewer.css");
+
+.annotation {
+    font-style: italic;
+    font-size: 0.95rem;
+    margin-top: 0.5rem;
+    color: #555;
+    border-left: 4px solid var(--accent-color);
+    padding-left: 1rem;
+    background-color: #fff8f8;
+}
+
+.color-swatch {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 0.75rem;
+    background-color: white;
+}
+
+.swatch {
+    width: 48px;
+    height: 48px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    flex-shrink: 0;
+}
+
+.color-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.hex {
+    font-weight: bold;
+    margin: 0;
+}
+
+.label {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* Responsive fix for very narrow screens */
+@media screen and (max-width: 480px) {
+    .color-swatch {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .swatch {
+        margin-bottom: 0.5rem;
+    }
+}

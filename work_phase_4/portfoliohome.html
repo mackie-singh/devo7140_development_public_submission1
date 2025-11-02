@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <!-- CSS Linking -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/layout.css" />
+        <link rel="stylesheet" href="css/components.css" />
+        <link rel="stylesheet" href="css/component_skeletons/button.css" />
+        <link rel="stylesheet" href="css/page_css/portfolio.css" />
+        <link rel="stylesheet" href="css/component_skeletons/footer.css" />
+        <link
+            rel="icon"
+            type="image/x-icon"
+            href="assets/favicon_io/favicon.ico"
+        />
+
+        <title>Portfolio</title>
+    </head>
+    <body>
+        <!-- MOBILE NAVIGATION -->
+        <nav id="nav-mobile" aria-label="Main Navigation">
+            <!-- Hamburger button -->
+            <button
+                id="menu-toggle"
+                aria-controls="mobile-menu"
+                aria-expanded="false"
+                aria-label="Open main menu"
+                class="menu-toggle"
+            >
+                <span aria-hidden="true" class="menu-icon"></span>
+            </button>
+
+            <!-- Overlay for background dim -->
+            <div id="menu-overlay" class="menu-overlay"></div>
+
+            <!-- Slide-out side menu -->
+            <div id="mobile-menu" class="mobile-menu">
+                <ul>
+                    <li>
+                        <a href="index.html" >🏠 Home</a>
+                    </li>
+                    <li>
+                        <button
+                            class="submenu-toggle"
+                            aria-expanded="false"
+                            aria-controls="community-submenu"
+                        >
+                            🫂 Community ▾
+                        </button>
+                        <ul id="community-submenu" class="submenu">
+                            <li><a href="community_home.html">📷 Creators</a></li>
+                            <li><a href="connect_messages.html">💬 Chat</a></li>
+                            <li><a href="resources.html">🪴 Grow</a></li>
+                            <li><a href="events.html">🎫 Events</a></li>
+                            <li><a href="forum.html">📜 Forum</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="portfoliohome.html" aria-current="page">🧙‍♂️ Portfolio</a></li>
+                    <li><a href="newshome.html">📰 News</a></li>
+                    <li><a href="about_us.html">✨ About Us</a></li>
+                    <li>
+                        <a href="implementation_rationale.html">⚖️ Rationale</a>
+                    </li>
+                    <li><a href="genai_mt_acknowledgement.html">🤖 AI</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <nav id="nav-desktop" aria-label="Main Navigation">
+            <ul>
+                <li>
+                    <a href="index.html" >CreatorLink</a>
+                </li>
+
+                <!-- CONNECT with dropdown -->
+                <li class="dropdown">
+                    <a href="community_home.html">Community ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="community_home.html">Creators</a></li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html">Grow</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="portfoliohome.html" aria-current="page">Portfolio</a></li>
+                <li><a href="newshome.html">News</a></li>
+                <li><a href="about_us.html">About Us</a></li>
+                <li><a href="implementation_rationale.html">Rationale</a></li>
+                <li><a href="genai_mt_acknowledgement.html">AI</a></li>
+            </ul>
+        </nav>
+
+        <main class="container">
+            <div class="return-btn-container">
+                <button id="return-btn">← Back</button>
+            </div>
+            <header class="portfolio-header">
+                <h1>My Portfolio</h1>
+                <p>
+                    Represent yourself authentically and showcase your creative
+                    journey.
+                </p>
+            </header>
+
+            <!-- Profile Overview -->
+            <section class="profile-overview card">
+                <div class="profile-photo">
+                    <img
+                        id="profileImagePreview"
+                        src="assets/naruto.png"
+                        alt="Profile Photo"
+                    />
+                    <button
+                        type="button"
+                        class="upload-btn"
+                        id="triggerUpload"
+                        aria-controls="profileImageUpload"
+                    >
+                        Change Photo
+                    </button>
+                    <input
+                        type="file"
+                        id="profileImageUpload"
+                        accept="image/*"
+                        hidden
+                        aria-label="Upload profile photo"
+                    />
+                </div>
+
+                <div class="profile-info">
+                    <input
+                        type="text"
+                        id="displayName"
+                        placeholder="Display Name"
+                        value="Your Name"
+                    />
+                    <input
+                        type="text"
+                        id="pronouns"
+                        placeholder="Pronouns (optional)"
+                        value="They/Them"
+                    />
+                    <textarea
+                        id="bio"
+                        rows="3"
+                        placeholder="Write a short bio..."
+                    >
+    Creative explorer blending art and technology.</textarea
+                    >
+                </div>
+            </section>
+
+            <!-- Account Details -->
+            <section class="account-details card">
+                <h2>Account Details</h2>
+                <form id="accountForm">
+                    <div class="form-grid">
+                        <label
+                            >Full Name
+                            <input
+                                type="text"
+                                id="fullName"
+                                placeholder="Optional"
+                            />
+                        </label>
+                        <label
+                            >Email
+                            <input
+                                type="email"
+                                id="email"
+                                placeholder="you@example.com"
+                            />
+                        </label>
+                        <label
+                            >Location
+                            <input
+                                type="text"
+                                id="location"
+                                placeholder="City, Country"
+                            />
+                        </label>
+                        <label
+                            >Account Visibility
+                            <select id="visibility">
+                                <option value="public">Public</option>
+                                <option value="private">Private</option>
+                            </select>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn info-save-btn">
+                        💾 Save Changes
+                    </button>
+                </form>
+            </section>
+
+            <!-- Creative Identity -->
+            <section class="creative-identity card">
+                <h2>Creative Identity</h2>
+                <label>Creative Roles (e.g., Artist, Designer, Musician)</label>
+                <input
+                    type="text"
+                    id="roles"
+                    placeholder="Enter roles separated by commas"
+                />
+
+                <label>Interests</label>
+                <div id="interestContainer" class="interest-container"></div>
+                <input
+                    type="text"
+                    id="newInterest"
+                    placeholder="Add an interest..."
+                />
+                <button id="addInterestBtn" class="btn small-btn">
+                    ➕ Add Interest
+                </button>
+            </section>
+
+            <!-- Portfolio Gallery -->
+            <section class="portfolio-gallery card">
+                <h2>My Portfolio Gallery</h2>
+                <div id="galleryGrid" class="gallery-grid">
+                    <!-- Images dynamically loaded -->
+                </div>
+                <button id="portfolioUploadBtn">➕ Add Image</button>
+                <input type="file" id="portfolioImageUpload" hidden />
+                <input
+                    type="file"
+                    id="portfolioImageUpload"
+                    accept="image/*"
+                    hidden
+                />
+            </section>
+
+            <!-- Social Links -->
+            <section class="social-links card">
+                <h2>Social Links</h2>
+                <p>Connect your other creative platforms:</p>
+                <input type="url" placeholder="Instagram URL" />
+                <input type="url" placeholder="Behance URL" />
+                <input type="url" placeholder="SoundCloud URL" />
+                <button class="btn info-save-btn">💾 Save Links</button>
+            </section>
+        </main>
+
+        <!-- Footer Section -->
+        <footer class="footer-banner">
+            <div class="footer-overlay"></div>
+            <div class="footer-content">
+                <p>&copy; 2025 Creator Link</p>
+
+                <nav aria-label="Footer Navigation">
+                    <ul class="footer-nav">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="community_home.html">Community</a></li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                        <li><a href="portfoliohome.html" aria-current="page">Portfolio</a></li>
+                        <li><a href="newshome.html">News</a></li>
+                        <li><a href="about_us.html">About Us</a></li>
+                        <li><a href="implementation_rationale.html">Rationale</a></li>
+                        <li><a href="genai_mt_acknowledgement.html">GenAI</a></li>
+                    </ul>
+                </nav>
+
+                <p>
+                    We are committed to fostering an inclusive, ethical, and
+                    supportive community.
+                </p>
+                <p>
+                    <a
+                        href="about_us.html"
+                        aria-label="Learn more about Creator Link"
+                    >
+                        Learn more about Creator Link</a
+                    >.
+                </p>
+
+                <a
+                    href="#top"
+                    class="back-to-top"
+                    aria-label="Back to top of page"
+                    >↑ Back to Top</a
+                >
+            </div>
+        </footer>
+
+        <script src="js/returnpage.js"></script>
+        <script type="module" src="js/portfolio.js" defer></script>
+        <script src="js/nav.js" defer></script>
+    </body>
+</html>

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- CSS Linking -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/layout.css" />
+        <link rel="stylesheet" href="css/components.css" />
+        <link rel="stylesheet" href="css/page_css/community_home.css" />
+        <link rel="stylesheet" href="css/component_skeletons/footer.css" />
+        <link
+            rel="icon"
+            type="image/x-icon"
+            href="assets/favicon_io/favicon.ico"
+        />
+        <!-- New -->
+
+        <title>Community</title>
+    </head>
+    <body>
+        <!-- MOBILE NAVIGATION -->
+        <nav id="nav-mobile" aria-label="Main Navigation">
+            <!-- Hamburger button -->
+            <button
+                id="menu-toggle"
+                aria-controls="mobile-menu"
+                aria-expanded="false"
+                aria-label="Open main menu"
+                class="menu-toggle"
+            >
+                <span aria-hidden="true" class="menu-icon"></span>
+            </button>
+
+            <!-- Overlay for background dim -->
+            <div id="menu-overlay" class="menu-overlay"></div>
+
+            <!-- Slide-out side menu -->
+            <div id="mobile-menu" class="mobile-menu">
+                <ul>
+                    <li>
+                        <a href="index.html">🏠 Home</a>
+                    </li>
+                    <li>
+                        <button
+                            class="submenu-toggle"
+                            aria-expanded="false"
+                            aria-controls="community-submenu"
+                        >
+                            🫂 Community ▾
+                        </button>
+                        <ul id="community-submenu" class="submenu">
+                            <li>
+                                <a
+                                    href="community_home.html"
+                                    aria-current="page"
+                                    >📷 Creators</a
+                                >
+                            </li>
+                            <li><a href="connect_messages.html">💬 Chat</a></li>
+                            <li><a href="resources.html">🪴 Grow</a></li>
+                            <li><a href="events.html">🎫 Events</a></li>
+                            <li><a href="forum.html">📜 Forum</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="portfoliohome.html">🧙‍♂️ Portfolio</a></li>
+                    <li><a href="newshome.html">📰 News</a></li>
+                    <li><a href="about_us.html">✨ About Us</a></li>
+                    <li>
+                        <a href="implementation_rationale.html">⚖️ Rationale</a>
+                    </li>
+                    <li><a href="genai_mt_acknowledgement.html">🤖 AI</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <nav id="nav-desktop" aria-label="Main Navigation">
+            <ul>
+                <li>
+                    <a href="index.html">CreatorLink</a>
+                </li>
+
+                <!-- CONNECT with dropdown -->
+                <li class="dropdown">
+                    <a href="community_home.html">Community ▾</a>
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a href="community_home.html" aria-current="page"
+                                >Creators</a
+                            >
+                        </li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html">Grow</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="portfoliohome.html">Portfolio</a></li>
+                <li><a href="newshome.html">News</a></li>
+                <li><a href="about_us.html">About Us</a></li>
+                <li><a href="implementation_rationale.html">Rationale</a></li>
+                <li><a href="genai_mt_acknowledgement.html">AI</a></li>
+            </ul>
+        </nav>
+
+        <main class="container">
+            <div class="return-btn-container">
+                <button id="return-btn">← Back</button>
+            </div>
+            <header class="community-header">
+                <h1>Explore the Creator Community</h1>
+                <p>
+                    Discover and connect with talented creators from around the
+                    world. Filter by category to find your niche.
+                </p>
+
+                <!-- ===== FILTER BAR ===== -->
+                <div class="filter-bar">
+                    <div class="filter-items">
+                        <!-- Content Type Dropdown -->
+                        <div class="filter-group">
+                            <label for="filter-type">Content Type:</label>
+                            <select id="filter-type" class="filter-dropdown">
+                                <option value="all">All</option>
+                                <option value="art">Art</option>
+                                <option value="music">Music</option>
+                                <option value="writing">Writing</option>
+                                <option value="photography">Photography</option>
+                            </select>
+                        </div>
+
+                        <!-- City Dropdown -->
+                        <div class="filter-group">
+                            <label for="filter-city">City:</label>
+                            <select id="filter-city" class="filter-dropdown">
+                                <option value="all">All</option>
+                                <option value="sydney">Sydney</option>
+                                <option value="melbourne">Melbourne</option>
+                                <option value="brisbane">Brisbane</option>
+                                <option value="perth">Perth</option>
+                                <option value="adelaide">Adelaide</option>
+                            </select>
+                        </div>
+
+                        <!-- Cultural Background Dropdown -->
+                        <div class="filter-group">
+                            <label for="filter-cultural"
+                                >Cultural Influence:</label
+                            >
+                            <select
+                                id="filter-cultural"
+                                class="filter-dropdown"
+                            >
+                                <option value="all">All</option>
+                                <option value="first-nations">
+                                    First Nations / Indigenous
+                                </option>
+                                <option value="asian">Asian</option>
+                                <option value="black">
+                                    Black / African Descent
+                                </option>
+                                <option value="latine">
+                                    Latine / Hispanic
+                                </option>
+                                <option value="middle-eastern">
+                                    Middle Eastern / North African
+                                </option>
+                                <option value="pacific-islander">
+                                    Pacific Islander
+                                </option>
+                                <option value="white">
+                                    White / European Descent
+                                </option>
+                                <option value="multiracial">
+                                    Multiracial / Mixed Heritage
+                                </option>
+                                <option value="prefer-not">
+                                    Prefer not to specify
+                                </option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="search-bar">Search</label>
+                            <input
+                                type="text"
+                                id="search-bar"
+                                placeholder="Creators, art styles, etc..."
+                                class="search-input"
+                            />
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <section class="creator-grid">
+                <!-- Each creator card -->
+                <div
+                    class="creator-card"
+                    data-category="art"
+                    data-cultural="black"
+                    data-gallery="assets/creator_pics/artbyanna.jpg,assets/creator_pics/lensbyliam.jpg,assets/creator_pics/wordsmith.jpg"
+                    data-gallery="assets/creator_pics/lensbyliam.jpg"
+                >
+                    <img
+                        src="assets/creator_pics/artbyanna.jpg"
+                        alt="Headshot image of a creator artbyanna"
+                        class="creator-img"
+                    />
+                    <div class="creator-info">
+                        <h3>@ArtByAnna</h3>
+                        <p>Digital Artist | Abstract Painter</p>
+                    </div>
+                    <div class="button-container">
+                        <button class="portfolio-btn">View Portfolio</button>
+                        <button class="connect-btn" data-user="@ArtByAnna">
+                            Connect
+                        </button>
+                    </div>
+                </div>
+
+                <div
+                    class="creator-card"
+                    data-category="music"
+                    data-cultural="asian"
+                    data-gallery="assets/creator_pics/artbyanna.jpg,assets/creator_pics/lensbyliam.jpg,assets/creator_pics/wordsmith.jpg"
+                    data-gallery="assets/creator_pics/lensbyliam.jpg"
+                >
+                    <img
+                        src="assets/creator_pics/beatsbyben.jpg"
+                        alt="Headshot image of a creator beatsbyben"
+                        class="creator-img"
+                    />
+                    <!--image credit: https://unsplash.com/photos/man-in-black-zip-up-jacket-p5BoBF0XJUA-->
+                    <div class="creator-info">
+                        <h3>@BeatsByBen</h3>
+                        <p>Music Producer | Lo-fi & Chill Beats</p>
+                    </div>
+                    <div class="button-container">
+                        <button class="portfolio-btn">View Portfolio</button>
+                        <button class="connect-btn" data-user="@BeatsByBen">
+                            Connect
+                        </button>
+                    </div>
+                </div>
+
+                <div
+                    class="creator-card"
+                    data-category="writing"
+                    data-cultural="white"
+                    data-gallery="assets/creator_pics/artbyanna.jpg,assets/creator_pics/lensbyliam.jpg,assets/creator_pics/wordsmith.jpg"
+                    data-gallery="assets/creator_pics/lensbyliam.jpg"
+                >
+                    <img
+                        src="assets/creator_pics/wordsmith.jpg"
+                        alt="Headshot image of a creator wordsmith"
+                        class="creator-img"
+                    />
+                    <!--image credit: https://unsplash.com/photos/woman-in-black-long-sleeve-shirt-sitting-on-white-couch-n1B6ftPB5Eg-->
+                    <div class="creator-info">
+                        <h3>@WordSmith</h3>
+                        <p>Creative Writer | Short Stories & Poetry</p>
+                    </div>
+                    <div class="button-container">
+                        <button class="portfolio-btn">View Portfolio</button>
+                        <button class="connect-btn" data-user="@WordSmith">
+                            Connect
+                        </button>
+                    </div>
+                </div>
+
+                <div
+                    class="creator-card"
+                    data-category="photography"
+                    data-cultural="asian"
+                    data-gallery="assets/creator_pics/artbyanna.jpg,assets/creator_pics/lensbyliam.jpg,assets/creator_pics/wordsmith.jpg"
+                    data-gallery="assets/creator_pics/lensbyliam.jpg"
+                >
+                    <img
+                        src="assets/creator_pics/lensbyliam.jpg"
+                        alt="Headshot image of a creator lensbyliam"
+                        class="creator-img"
+                    />
+                    <!--image credit: https://unsplash.com/photos/woman-in-red-and-white-plaid-shirt-and-blue-denim-jeans-holding-black-and-white-camera-dKsA5xl8Ygo-->
+                    <div class="creator-info">
+                        <h3>@LensByLiam</h3>
+                        <p>Urban Photographer | Street Life</p>
+                    </div>
+                    <div class="button-container">
+                        <button class="portfolio-btn">View Portfolio</button>
+                        <button class="connect-btn" data-user="@LensByLiam">
+                            Connect
+                        </button>
+                    </div>
+                </div>
+
+                <div
+                    class="creator-card"
+                    data-category="art"
+                    data-cultural="multiracial"
+                    data-gallery="assets/creator_pics/artbyanna.jpg,assets/creator_pics/lensbyliam.jpg,assets/creator_pics/wordsmith.jpg"
+                    data-gallery="assets/creator_pics/lensbyliam.jpg"
+                >
+                    <img
+                        src="assets/creator_pics/sketchysam.jpg"
+                        alt="Headshot image of a creator sketchysame with a paintbrush and microsoft tablet"
+                        class="creator-img"
+                    /><!--image cedit: https://unsplash.com/photos/a-woman-sitting-on-a-box-holding-a-paintbrush-xdBNenLCAc0 -->
+                    <div class="creator-info">
+                        <h3>@SketchySam</h3>
+                        <p>Illustrator | Character Design</p>
+                    </div>
+                    <div class="button-container">
+                        <button class="portfolio-btn">View Portfolio</button>
+                        <button class="connect-btn" data-user="@SketchySam">
+                            Connect
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- Footer Section -->
+        <footer class="footer-banner">
+            <div class="footer-overlay"></div>
+            <div class="footer-content" role="contentinfo">
+                <p>&copy; 2025 Creator Link</p>
+
+                <nav aria-label="Footer Navigation">
+                    <ul class="footer-nav">
+                        <li><a href="index.html">Home</a></li>
+                        <li>
+                            <a href="community_home.html" aria-current="page"
+                                >Community</a
+                            >
+                        </li>
+                        <li><a href="connect_messages.html">Chat</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="portfoliohome.html">Portfolio</a></li>
+                        <li><a href="newshome.html">News</a></li>
+                        <li><a href="about_us.html">About Us</a></li>
+                        <li>
+                            <a href="implementation_rationale.html"
+                                >Rationale</a
+                            >
+                        </li>
+                        <li>
+                            <a href="genai_mt_acknowledgement.html">GenAI</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <p>
+                    We are committed to fostering an inclusive, ethical, and
+                    supportive community.
+                </p>
+                <p>
+                    <a
+                        href="about_us.html"
+                        aria-label="Learn more about Creator Link"
+                    >
+                        Learn more about Creator Link</a
+                    >.
+                </p>
+
+                <a
+                    href="#top"
+                    class="back-to-top"
+                    aria-label="Back to top of page"
+                    >↑ Back to Top</a
+                >
+            </div>
+        </footer>
+
+        <!--JS linking-->
+        <script src="js/returnpage.js"></script>
+        <script src="js/community.js" defer></script>
+        <script src="js/nav.js" defer></script>
+    </body>
+</html>

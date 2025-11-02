@@ -1,0 +1,48 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+    color: var(--text-color); /* color applies to text */
+    background-color: var(--background-color);
+}
+
+body {
+    font-family: 'Nunito', sans-serif; /* new */
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+/* Headings (h1 to h5) styles*/
+h1, h2, h3, h4, h5, p {
+    line-height: 1.5;
+    margin: 0 0 1rem 0; /* Optional spacing after headings */
+}
+
+/* Typography (Using Golden Ratio) */
+h1 {
+font-size: 4.2rem; /* 2.6 x 1.618 rounded */
+color: var(--primary-color);
+}
+
+h2 {
+    font-size: 2.6rem; /* 1.6 x 1.618* rounded */
+    font-weight: 700;
+}
+
+h3 {
+    font-size: 1.6rem; /* 1 x 1.618* rounded */
+    font-weight: 700;
+}
+
+p {
+    font-size: 1rem;
+}
+
+ul {
+    list-style-type: disc; /* default for <ul> */
+    padding-left: 1.5rem;   /* add space so bullets aren't cut off */
+    margin: 1rem 0;
+}
+
+li {
+    margin-bottom: 0.5rem; /* optional spacing between list items */
+}

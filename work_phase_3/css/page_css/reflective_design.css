@@ -1,0 +1,105 @@
+.image-block {
+    margin-bottom: 1.5rem;
+}
+
+/* ----- STICKY PAGE NAVIGATION ----- */
+.page-nav {
+    position: sticky;
+    top: 60px; /* height of your #nav-desktop */
+    z-index: 900; /* below #nav-desktop (which is 1000) */
+    background-color: white;
+    padding: 1rem;
+    border-bottom: 1px solid #ccc;
+}
+
+/* Use grid to make nav buttons responsive */
+.page-nav ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 0.5rem;
+    padding: 0;
+    margin: 0;
+}
+
+.page-nav li {
+    margin: 0;
+}
+
+.page-nav a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    background-color: #0077cc;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.page-nav a:hover {
+    background-color: #005fa3;
+    transform: scale(1.02);
+}
+
+.page-nav a:focus {
+    outline: 2px solid #000;
+    outline-offset: 2px;
+}
+
+/* ===== Community Card Styles (API FORM)===== */
+.community-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fafafa;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.community-card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.community-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #0077cc;
+}
+
+.community-name {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.community-message {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+.community-email {
+    font-size: 0.95rem;
+    color: #444;
+}
+
+.community-email a {
+    color: #0077cc;
+    text-decoration: none;
+}
+
+.community-email a:hover {
+    text-decoration: underline;
+}

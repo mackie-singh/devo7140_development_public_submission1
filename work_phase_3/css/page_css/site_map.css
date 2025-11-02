@@ -1,0 +1,19 @@
+.accordion-header {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* Nested Accordion Styles */
+
+.accordion.nested .accordion-header {
+    background-color: var(--accent-color);
+    color: white;
+    border: 1px solid var(--accent-color);
+    border-radius: 10px 10px 0 0;
+}
+
+.accordion.nested .accordion-content {
+    color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+    border-radius: 0 0 10px 10px;
+}
